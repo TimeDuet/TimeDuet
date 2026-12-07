@@ -1,0 +1,2702 @@
+{
+ "t001": {
+  "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    23.008,
+    29.026
+   ]
+  ],
+  "visual_gt": [
+   [
+    23.008,
+    29.026
+   ]
+  ],
+  "total_gt": [
+   [
+    23.008,
+    29.026
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    23.008,
+    29.026
+   ]
+  ],
+  "duration_sec": 101.211
+ },
+ "t002": {
+  "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q08",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.401,
+  "audio_gt": [
+   [
+    92.022,
+    98.211
+   ]
+  ],
+  "visual_gt": [
+   [
+    90.621,
+    96.81
+   ]
+  ],
+  "total_gt": [
+   [
+    90.621,
+    98.211
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    92.022,
+    96.81
+   ]
+  ],
+  "duration_sec": 101.211
+ },
+ "t003": {
+  "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q06",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -0.844,
+  "audio_gt": [
+   [
+    66.836,
+    72.347
+   ]
+  ],
+  "visual_gt": [
+   [
+    67.679,
+    73.191
+   ]
+  ],
+  "total_gt": [
+   [
+    66.836,
+    73.191
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    67.679,
+    72.347
+   ]
+  ],
+  "duration_sec": 101.211
+ },
+ "t004": {
+  "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q00",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.194,
+  "audio_gt": [
+   [
+    4.194,
+    13.11
+   ]
+  ],
+  "visual_gt": [
+   [
+    3.0,
+    11.916
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    13.11
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    4.194,
+    11.916
+   ]
+  ],
+  "duration_sec": 90.845
+ },
+ "t005": {
+  "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q05",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -5.292,
+  "audio_gt": [
+   [
+    65.998,
+    74.376
+   ]
+  ],
+  "visual_gt": [
+   [
+    71.29,
+    79.668
+   ]
+  ],
+  "total_gt": [
+   [
+    65.998,
+    79.668
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    71.29,
+    74.376
+   ]
+  ],
+  "duration_sec": 90.845
+ },
+ "t006": {
+  "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q06",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    82.668,
+    87.845
+   ]
+  ],
+  "visual_gt": [
+   [
+    82.668,
+    87.845
+   ]
+  ],
+  "total_gt": [
+   [
+    82.668,
+    87.845
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    82.668,
+    87.845
+   ]
+  ],
+  "duration_sec": 90.845
+ },
+ "t007": {
+  "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q07",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.421,
+  "audio_gt": [
+   [
+    94.395,
+    102.91
+   ]
+  ],
+  "visual_gt": [
+   [
+    92.974,
+    101.489
+   ]
+  ],
+  "total_gt": [
+   [
+    92.974,
+    102.91
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    94.395,
+    101.489
+   ]
+  ],
+  "duration_sec": 116.4
+ },
+ "t008": {
+  "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q01",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    13.005,
+    18.793
+   ]
+  ],
+  "visual_gt": [
+   [
+    13.005,
+    18.793
+   ]
+  ],
+  "total_gt": [
+   [
+    13.005,
+    18.793
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    13.005,
+    18.793
+   ]
+  ],
+  "duration_sec": 116.4
+ },
+ "t009": {
+  "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q00",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -1.29,
+  "audio_gt": [
+   [
+    3.0,
+    8.715
+   ]
+  ],
+  "visual_gt": [
+   [
+    4.29,
+    10.005
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    10.005
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    4.29,
+    8.715
+   ]
+  ],
+  "duration_sec": 116.4
+ },
+ "t010": {
+  "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q06",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    86.254,
+    94.998
+   ]
+  ],
+  "visual_gt": [
+   [
+    86.254,
+    94.998
+   ]
+  ],
+  "total_gt": [
+   [
+    86.254,
+    94.998
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    86.254,
+    94.998
+   ]
+  ],
+  "duration_sec": 119.102
+ },
+ "t011": {
+  "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q05",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 7.232,
+  "audio_gt": [
+   [
+    73.805,
+    83.254
+   ]
+  ],
+  "visual_gt": [
+   [
+    66.573,
+    76.022
+   ]
+  ],
+  "total_gt": [
+   [
+    66.573,
+    83.254
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    73.805,
+    76.022
+   ]
+  ],
+  "duration_sec": 119.102
+ },
+ "t012": {
+  "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q01",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -2.617,
+  "audio_gt": [
+   [
+    17.944,
+    25.117
+   ]
+  ],
+  "visual_gt": [
+   [
+    20.56,
+    27.734
+   ]
+  ],
+  "total_gt": [
+   [
+    17.944,
+    27.734
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    20.56,
+    25.117
+   ]
+  ],
+  "duration_sec": 119.102
+ },
+ "t013": {
+  "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q04",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -3.212,
+  "audio_gt": [
+   [
+    51.017,
+    59.734
+   ]
+  ],
+  "visual_gt": [
+   [
+    54.229,
+    62.946
+   ]
+  ],
+  "total_gt": [
+   [
+    51.017,
+    62.946
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    54.229,
+    59.734
+   ]
+  ],
+  "duration_sec": 113.616
+ },
+ "t014": {
+  "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q08",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.098,
+  "audio_gt": [
+   [
+    101.106,
+    110.616
+   ]
+  ],
+  "visual_gt": [
+   [
+    100.008,
+    109.518
+   ]
+  ],
+  "total_gt": [
+   [
+    100.008,
+    110.616
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    101.106,
+    109.518
+   ]
+  ],
+  "duration_sec": 113.616
+ },
+ "t015": {
+  "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q07",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    89.41,
+    97.008
+   ]
+  ],
+  "visual_gt": [
+   [
+    89.41,
+    97.008
+   ]
+  ],
+  "total_gt": [
+   [
+    89.41,
+    97.008
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    89.41,
+    97.008
+   ]
+  ],
+  "duration_sec": 113.616
+ },
+ "t016": {
+  "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q05",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 6.887,
+  "audio_gt": [
+   [
+    73.835,
+    82.972
+   ]
+  ],
+  "visual_gt": [
+   [
+    66.948,
+    76.085
+   ]
+  ],
+  "total_gt": [
+   [
+    66.948,
+    82.972
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    73.835,
+    76.085
+   ]
+  ],
+  "duration_sec": 110.748
+ },
+ "t017": {
+  "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q07",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    98.792,
+    107.748
+   ]
+  ],
+  "visual_gt": [
+   [
+    98.792,
+    107.748
+   ]
+  ],
+  "total_gt": [
+   [
+    98.792,
+    107.748
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    98.792,
+    107.748
+   ]
+  ],
+  "duration_sec": 110.748
+ },
+ "t018": {
+  "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q01",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -2.004,
+  "audio_gt": [
+   [
+    19.156,
+    24.524
+   ]
+  ],
+  "visual_gt": [
+   [
+    21.161,
+    26.528
+   ]
+  ],
+  "total_gt": [
+   [
+    19.156,
+    26.528
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    21.161,
+    24.524
+   ]
+  ],
+  "duration_sec": 110.748
+ },
+ "t019": {
+  "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q02",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 5.701,
+  "audio_gt": [
+   [
+    35.497,
+    44.714
+   ]
+  ],
+  "visual_gt": [
+   [
+    29.796,
+    39.013
+   ]
+  ],
+  "total_gt": [
+   [
+    29.796,
+    44.714
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    35.497,
+    39.013
+   ]
+  ],
+  "duration_sec": 79.954
+ },
+ "t020": {
+  "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q04",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -2.57,
+  "audio_gt": [
+   [
+    57.543,
+    66.293
+   ]
+  ],
+  "visual_gt": [
+   [
+    60.114,
+    68.863
+   ]
+  ],
+  "total_gt": [
+   [
+    57.543,
+    68.863
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    60.114,
+    66.293
+   ]
+  ],
+  "duration_sec": 79.954
+ },
+ "t021": {
+  "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q05",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    71.863,
+    76.954
+   ]
+  ],
+  "visual_gt": [
+   [
+    71.863,
+    76.954
+   ]
+  ],
+  "total_gt": [
+   [
+    71.863,
+    76.954
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    71.863,
+    76.954
+   ]
+  ],
+  "duration_sec": 79.954
+ },
+ "t022": {
+  "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q03",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    41.289,
+    49.599
+   ]
+  ],
+  "visual_gt": [
+   [
+    41.289,
+    49.599
+   ]
+  ],
+  "total_gt": [
+   [
+    41.289,
+    49.599
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    41.289,
+    49.599
+   ]
+  ],
+  "duration_sec": 68.184
+ },
+ "t023": {
+  "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q01",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 2.051,
+  "audio_gt": [
+   [
+    18.629,
+    26.818
+   ]
+  ],
+  "visual_gt": [
+   [
+    16.578,
+    24.768
+   ]
+  ],
+  "total_gt": [
+   [
+    16.578,
+    26.818
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    18.629,
+    24.768
+   ]
+  ],
+  "duration_sec": 68.184
+ },
+ "t024": {
+  "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q00",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -2.87,
+  "audio_gt": [
+   [
+    3.0,
+    10.708
+   ]
+  ],
+  "visual_gt": [
+   [
+    5.87,
+    13.578
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    13.578
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    5.87,
+    10.708
+   ]
+  ],
+  "duration_sec": 68.184
+ },
+ "t025": {
+  "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q03",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -2.428,
+  "audio_gt": [
+   [
+    46.726,
+    55.663
+   ]
+  ],
+  "visual_gt": [
+   [
+    49.154,
+    58.091
+   ]
+  ],
+  "total_gt": [
+   [
+    46.726,
+    58.091
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    49.154,
+    55.663
+   ]
+  ],
+  "duration_sec": 98.867
+ },
+ "t026": {
+  "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q00",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    3.0,
+    12.941
+   ]
+  ],
+  "visual_gt": [
+   [
+    3.0,
+    12.941
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    12.941
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    3.0,
+    12.941
+   ]
+  ],
+  "duration_sec": 98.867
+ },
+ "t027": {
+  "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q05",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 6.295,
+  "audio_gt": [
+   [
+    75.407,
+    84.348
+   ]
+  ],
+  "visual_gt": [
+   [
+    69.111,
+    78.053
+   ]
+  ],
+  "total_gt": [
+   [
+    69.111,
+    84.348
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    75.407,
+    78.053
+   ]
+  ],
+  "duration_sec": 98.867
+ },
+ "t028": {
+  "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q06",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -6.026,
+  "audio_gt": [
+   [
+    70.828,
+    79.036
+   ]
+  ],
+  "visual_gt": [
+   [
+    76.853,
+    85.062
+   ]
+  ],
+  "total_gt": [
+   [
+    70.828,
+    85.062
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    76.853,
+    79.036
+   ]
+  ],
+  "duration_sec": 112.727
+ },
+ "t029": {
+  "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q01",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    15.578,
+    20.802
+   ]
+  ],
+  "visual_gt": [
+   [
+    15.578,
+    20.802
+   ]
+  ],
+  "total_gt": [
+   [
+    15.578,
+    20.802
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    15.578,
+    20.802
+   ]
+  ],
+  "duration_sec": 112.727
+ },
+ "t030": {
+  "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q00",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 2.3,
+  "audio_gt": [
+   [
+    5.3,
+    12.578
+   ]
+  ],
+  "visual_gt": [
+   [
+    3.0,
+    10.278
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    12.578
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    5.3,
+    10.278
+   ]
+  ],
+  "duration_sec": 112.727
+ },
+ "t031": {
+  "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q07",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 7.544,
+  "audio_gt": [
+   [
+    81.562,
+    91.212
+   ]
+  ],
+  "visual_gt": [
+   [
+    74.018,
+    83.668
+   ]
+  ],
+  "total_gt": [
+   [
+    74.018,
+    91.212
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    81.562,
+    83.668
+   ]
+  ],
+  "duration_sec": 106.552
+ },
+ "t032": {
+  "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q05",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -1.269,
+  "audio_gt": [
+   [
+    52.758,
+    60.375
+   ]
+  ],
+  "visual_gt": [
+   [
+    54.027,
+    61.645
+   ]
+  ],
+  "total_gt": [
+   [
+    52.758,
+    61.645
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    54.027,
+    60.375
+   ]
+  ],
+  "duration_sec": 106.552
+ },
+ "t033": {
+  "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q01",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    13.508,
+    19.31
+   ]
+  ],
+  "visual_gt": [
+   [
+    13.508,
+    19.31
+   ]
+  ],
+  "total_gt": [
+   [
+    13.508,
+    19.31
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    13.508,
+    19.31
+   ]
+  ],
+  "duration_sec": 106.552
+ },
+ "t034": {
+  "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q02",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -3.639,
+  "audio_gt": [
+   [
+    27.479,
+    35.333
+   ]
+  ],
+  "visual_gt": [
+   [
+    31.118,
+    38.971
+   ]
+  ],
+  "total_gt": [
+   [
+    27.479,
+    38.971
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    31.118,
+    35.333
+   ]
+  ],
+  "duration_sec": 86.875
+ },
+ "t035": {
+  "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q01",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    15.128,
+    24.479
+   ]
+  ],
+  "visual_gt": [
+   [
+    15.128,
+    24.479
+   ]
+  ],
+  "total_gt": [
+   [
+    15.128,
+    24.479
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    15.128,
+    24.479
+   ]
+  ],
+  "duration_sec": 86.875
+ },
+ "t036": {
+  "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q04",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 3.899,
+  "audio_gt": [
+   [
+    56.413,
+    61.491
+   ]
+  ],
+  "visual_gt": [
+   [
+    52.513,
+    57.592
+   ]
+  ],
+  "total_gt": [
+   [
+    52.513,
+    61.491
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    56.413,
+    57.592
+   ]
+  ],
+  "duration_sec": 86.875
+ },
+ "t037": {
+  "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q06",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.703,
+  "audio_gt": [
+   [
+    89.361,
+    97.854
+   ]
+  ],
+  "visual_gt": [
+   [
+    87.658,
+    96.151
+   ]
+  ],
+  "total_gt": [
+   [
+    87.658,
+    97.854
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    89.361,
+    96.151
+   ]
+  ],
+  "duration_sec": 100.854
+ },
+ "t038": {
+  "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q00",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -3.308,
+  "audio_gt": [
+   [
+    3.0,
+    9.508
+   ]
+  ],
+  "visual_gt": [
+   [
+    6.308,
+    12.817
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    12.817
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    6.308,
+    9.508
+   ]
+  ],
+  "duration_sec": 100.854
+ },
+ "t039": {
+  "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q03",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    44.31,
+    52.426
+   ]
+  ],
+  "visual_gt": [
+   [
+    44.31,
+    52.426
+   ]
+  ],
+  "total_gt": [
+   [
+    44.31,
+    52.426
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    44.31,
+    52.426
+   ]
+  ],
+  "duration_sec": 100.854
+ },
+ "t040": {
+  "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q01",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    20.777,
+    29.322
+   ]
+  ],
+  "visual_gt": [
+   [
+    20.777,
+    29.322
+   ]
+  ],
+  "total_gt": [
+   [
+    20.777,
+    29.322
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    20.777,
+    29.322
+   ]
+  ],
+  "duration_sec": 107.711
+ },
+ "t041": {
+  "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q03",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -1.933,
+  "audio_gt": [
+   [
+    46.83,
+    54.939
+   ]
+  ],
+  "visual_gt": [
+   [
+    48.763,
+    56.872
+   ]
+  ],
+  "total_gt": [
+   [
+    46.83,
+    56.872
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    48.763,
+    54.939
+   ]
+  ],
+  "duration_sec": 107.711
+ },
+ "t042": {
+  "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q04",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 4.142,
+  "audio_gt": [
+   [
+    64.014,
+    69.605
+   ]
+  ],
+  "visual_gt": [
+   [
+    59.872,
+    65.463
+   ]
+  ],
+  "total_gt": [
+   [
+    59.872,
+    69.605
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    64.014,
+    65.463
+   ]
+  ],
+  "duration_sec": 107.711
+ },
+ "t043": {
+  "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q03",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 6.377,
+  "audio_gt": [
+   [
+    39.744,
+    49.112
+   ]
+  ],
+  "visual_gt": [
+   [
+    33.368,
+    42.735
+   ]
+  ],
+  "total_gt": [
+   [
+    33.368,
+    49.112
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    39.744,
+    42.735
+   ]
+  ],
+  "duration_sec": 112.357
+ },
+ "t044": {
+  "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q07",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -1.941,
+  "audio_gt": [
+   [
+    87.282,
+    95.849
+   ]
+  ],
+  "visual_gt": [
+   [
+    89.223,
+    97.79
+   ]
+  ],
+  "total_gt": [
+   [
+    87.282,
+    97.79
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    89.223,
+    95.849
+   ]
+  ],
+  "duration_sec": 112.357
+ },
+ "t045": {
+  "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q08",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    100.79,
+    109.357
+   ]
+  ],
+  "visual_gt": [
+   [
+    100.79,
+    109.357
+   ]
+  ],
+  "total_gt": [
+   [
+    100.79,
+    109.357
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    100.79,
+    109.357
+   ]
+  ],
+  "duration_sec": 112.357
+ },
+ "t046": {
+  "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q01",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 3.396,
+  "audio_gt": [
+   [
+    20.768,
+    28.539
+   ]
+  ],
+  "visual_gt": [
+   [
+    17.372,
+    25.143
+   ]
+  ],
+  "total_gt": [
+   [
+    17.372,
+    28.539
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    20.768,
+    25.143
+   ]
+  ],
+  "duration_sec": 65.349
+ },
+ "t047": {
+  "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q00",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -2.042,
+  "audio_gt": [
+   [
+    3.0,
+    12.329
+   ]
+  ],
+  "visual_gt": [
+   [
+    5.042,
+    14.372
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    14.372
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    5.042,
+    12.329
+   ]
+  ],
+  "duration_sec": 65.349
+ },
+ "t048": {
+  "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q03",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    43.299,
+    48.554
+   ]
+  ],
+  "visual_gt": [
+   [
+    43.299,
+    48.554
+   ]
+  ],
+  "total_gt": [
+   [
+    43.299,
+    48.554
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    43.299,
+    48.554
+   ]
+  ],
+  "duration_sec": 65.349
+ },
+ "t049": {
+  "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q01",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.99,
+  "audio_gt": [
+   [
+    21.649,
+    29.174
+   ]
+  ],
+  "visual_gt": [
+   [
+    19.659,
+    27.184
+   ]
+  ],
+  "total_gt": [
+   [
+    19.659,
+    29.174
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    21.649,
+    27.184
+   ]
+  ],
+  "duration_sec": 77.765
+ },
+ "t050": {
+  "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    32.174,
+    41.678
+   ]
+  ],
+  "visual_gt": [
+   [
+    32.174,
+    41.678
+   ]
+  ],
+  "total_gt": [
+   [
+    32.174,
+    41.678
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    32.174,
+    41.678
+   ]
+  ],
+  "duration_sec": 77.765
+ },
+ "t051": {
+  "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q00",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -4.094,
+  "audio_gt": [
+   [
+    3.0,
+    12.565
+   ]
+  ],
+  "visual_gt": [
+   [
+    7.094,
+    16.659
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    16.659
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    7.094,
+    12.565
+   ]
+  ],
+  "duration_sec": 77.765
+ },
+ "t052": {
+  "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q07",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -6.348,
+  "audio_gt": [
+   [
+    91.048,
+    100.026
+   ]
+  ],
+  "visual_gt": [
+   [
+    97.396,
+    106.374
+   ]
+  ],
+  "total_gt": [
+   [
+    91.048,
+    106.374
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    97.396,
+    100.026
+   ]
+  ],
+  "duration_sec": 109.374
+ },
+ "t053": {
+  "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q00",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.733,
+  "audio_gt": [
+   [
+    4.733,
+    12.26
+   ]
+  ],
+  "visual_gt": [
+   [
+    3.0,
+    10.527
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    12.26
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    4.733,
+    10.527
+   ]
+  ],
+  "duration_sec": 109.374
+ },
+ "t054": {
+  "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    26.16,
+    32.812
+   ]
+  ],
+  "visual_gt": [
+   [
+    26.16,
+    32.812
+   ]
+  ],
+  "total_gt": [
+   [
+    26.16,
+    32.812
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    26.16,
+    32.812
+   ]
+  ],
+  "duration_sec": 109.374
+ },
+ "t055": {
+  "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    29.045,
+    37.857
+   ]
+  ],
+  "visual_gt": [
+   [
+    29.045,
+    37.857
+   ]
+  ],
+  "total_gt": [
+   [
+    29.045,
+    37.857
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    29.045,
+    37.857
+   ]
+  ],
+  "duration_sec": 80.005
+ },
+ "t056": {
+  "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q03",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 4.294,
+  "audio_gt": [
+   [
+    45.151,
+    51.264
+   ]
+  ],
+  "visual_gt": [
+   [
+    40.857,
+    46.97
+   ]
+  ],
+  "total_gt": [
+   [
+    40.857,
+    51.264
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    45.151,
+    46.97
+   ]
+  ],
+  "duration_sec": 80.005
+ },
+ "t057": {
+  "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q05",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -4.615,
+  "audio_gt": [
+   [
+    65.12,
+    72.39
+   ]
+  ],
+  "visual_gt": [
+   [
+    69.735,
+    77.005
+   ]
+  ],
+  "total_gt": [
+   [
+    65.12,
+    77.005
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    69.735,
+    72.39
+   ]
+  ],
+  "duration_sec": 80.005
+ },
+ "t058": {
+  "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q00",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -3.684,
+  "audio_gt": [
+   [
+    3.0,
+    12.672
+   ]
+  ],
+  "visual_gt": [
+   [
+    6.684,
+    16.355
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    16.355
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    6.684,
+    12.672
+   ]
+  ],
+  "duration_sec": 84.847
+ },
+ "t059": {
+  "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q04",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    57.8,
+    65.249
+   ]
+  ],
+  "visual_gt": [
+   [
+    57.8,
+    65.249
+   ]
+  ],
+  "total_gt": [
+   [
+    57.8,
+    65.249
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    57.8,
+    65.249
+   ]
+  ],
+  "duration_sec": 84.847
+ },
+ "t060": {
+  "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q05",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 5.822,
+  "audio_gt": [
+   [
+    74.071,
+    81.847
+   ]
+  ],
+  "visual_gt": [
+   [
+    68.249,
+    76.025
+   ]
+  ],
+  "total_gt": [
+   [
+    68.249,
+    81.847
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    74.071,
+    76.025
+   ]
+  ],
+  "duration_sec": 84.847
+ },
+ "t061": {
+  "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q01",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.751,
+  "audio_gt": [
+   [
+    20.206,
+    25.272
+   ]
+  ],
+  "visual_gt": [
+   [
+    18.454,
+    23.521
+   ]
+  ],
+  "total_gt": [
+   [
+    18.454,
+    25.272
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    20.206,
+    23.521
+   ]
+  ],
+  "duration_sec": 74.458
+ },
+ "t062": {
+  "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q02",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -0.973,
+  "audio_gt": [
+   [
+    28.272,
+    36.943
+   ]
+  ],
+  "visual_gt": [
+   [
+    29.245,
+    37.916
+   ]
+  ],
+  "total_gt": [
+   [
+    28.272,
+    37.916
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    29.245,
+    36.943
+   ]
+  ],
+  "duration_sec": 74.458
+ },
+ "t063": {
+  "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q03",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    40.916,
+    48.727
+   ]
+  ],
+  "visual_gt": [
+   [
+    40.916,
+    48.727
+   ]
+  ],
+  "total_gt": [
+   [
+    40.916,
+    48.727
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    40.916,
+    48.727
+   ]
+  ],
+  "duration_sec": 74.458
+ },
+ "t064": {
+  "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q07",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -1.699,
+  "audio_gt": [
+   [
+    84.666,
+    94.155
+   ]
+  ],
+  "visual_gt": [
+   [
+    86.366,
+    95.855
+   ]
+  ],
+  "total_gt": [
+   [
+    84.666,
+    95.855
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    86.366,
+    94.155
+   ]
+  ],
+  "duration_sec": 111.218
+ },
+ "t065": {
+  "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q06",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    72.358,
+    81.666
+   ]
+  ],
+  "visual_gt": [
+   [
+    72.358,
+    81.666
+   ]
+  ],
+  "total_gt": [
+   [
+    72.358,
+    81.666
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    72.358,
+    81.666
+   ]
+  ],
+  "duration_sec": 111.218
+ },
+ "t066": {
+  "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q08",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.862,
+  "audio_gt": [
+   [
+    100.717,
+    108.218
+   ]
+  ],
+  "visual_gt": [
+   [
+    98.855,
+    106.355
+   ]
+  ],
+  "total_gt": [
+   [
+    98.855,
+    108.218
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    100.717,
+    106.355
+   ]
+  ],
+  "duration_sec": 111.218
+ },
+ "t067": {
+  "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q03",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -0.714,
+  "audio_gt": [
+   [
+    36.7,
+    43.838
+   ]
+  ],
+  "visual_gt": [
+   [
+    37.413,
+    44.552
+   ]
+  ],
+  "total_gt": [
+   [
+    36.7,
+    44.552
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    37.413,
+    43.838
+   ]
+  ],
+  "duration_sec": 110.902
+ },
+ "t068": {
+  "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q05",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    62.596,
+    69.327
+   ]
+  ],
+  "visual_gt": [
+   [
+    62.596,
+    69.327
+   ]
+  ],
+  "total_gt": [
+   [
+    62.596,
+    69.327
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    62.596,
+    69.327
+   ]
+  ],
+  "duration_sec": 110.902
+ },
+ "t069": {
+  "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q08",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 2.074,
+  "audio_gt": [
+   [
+    102.761,
+    107.902
+   ]
+  ],
+  "visual_gt": [
+   [
+    100.687,
+    105.829
+   ]
+  ],
+  "total_gt": [
+   [
+    100.687,
+    107.902
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    102.761,
+    105.829
+   ]
+  ],
+  "duration_sec": 110.902
+ },
+ "t070": {
+  "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    25.664,
+    31.719
+   ]
+  ],
+  "visual_gt": [
+   [
+    25.664,
+    31.719
+   ]
+  ],
+  "total_gt": [
+   [
+    25.664,
+    31.719
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    25.664,
+    31.719
+   ]
+  ],
+  "duration_sec": 58.293
+ },
+ "t071": {
+  "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q01",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 3.627,
+  "audio_gt": [
+   [
+    16.768,
+    22.664
+   ]
+  ],
+  "visual_gt": [
+   [
+    13.14,
+    19.037
+   ]
+  ],
+  "total_gt": [
+   [
+    13.14,
+    22.664
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    16.768,
+    19.037
+   ]
+  ],
+  "duration_sec": 58.293
+ },
+ "t072": {
+  "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q00",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -0.909,
+  "audio_gt": [
+   [
+    3.0,
+    9.231
+   ]
+  ],
+  "visual_gt": [
+   [
+    3.909,
+    10.14
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    10.14
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    3.909,
+    9.231
+   ]
+  ],
+  "duration_sec": 58.293
+ },
+ "t073": {
+  "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q07",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    87.693,
+    95.41
+   ]
+  ],
+  "visual_gt": [
+   [
+    87.693,
+    95.41
+   ]
+  ],
+  "total_gt": [
+   [
+    87.693,
+    95.41
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    87.693,
+    95.41
+   ]
+  ],
+  "duration_sec": 98.41
+ },
+ "t074": {
+  "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q02",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -0.935,
+  "audio_gt": [
+   [
+    27.953,
+    33.894
+   ]
+  ],
+  "visual_gt": [
+   [
+    28.888,
+    34.829
+   ]
+  ],
+  "total_gt": [
+   [
+    27.953,
+    34.829
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    28.888,
+    33.894
+   ]
+  ],
+  "duration_sec": 98.41
+ },
+ "t075": {
+  "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q04",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 4.457,
+  "audio_gt": [
+   [
+    52.282,
+    61.109
+   ]
+  ],
+  "visual_gt": [
+   [
+    47.825,
+    56.652
+   ]
+  ],
+  "total_gt": [
+   [
+    47.825,
+    61.109
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    52.282,
+    56.652
+   ]
+  ],
+  "duration_sec": 98.41
+ },
+ "t076": {
+  "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q06",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 2.964,
+  "audio_gt": [
+   [
+    71.574,
+    80.013
+   ]
+  ],
+  "visual_gt": [
+   [
+    68.609,
+    77.049
+   ]
+  ],
+  "total_gt": [
+   [
+    68.609,
+    80.013
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    71.574,
+    77.049
+   ]
+  ],
+  "duration_sec": 107.978
+ },
+ "t077": {
+  "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    26.254,
+    33.281
+   ]
+  ],
+  "visual_gt": [
+   [
+    26.254,
+    33.281
+   ]
+  ],
+  "total_gt": [
+   [
+    26.254,
+    33.281
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    26.254,
+    33.281
+   ]
+  ],
+  "duration_sec": 107.978
+ },
+ "t078": {
+  "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q05",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -1.843,
+  "audio_gt": [
+   [
+    57.943,
+    63.766
+   ]
+  ],
+  "visual_gt": [
+   [
+    59.787,
+    65.609
+   ]
+  ],
+  "total_gt": [
+   [
+    57.943,
+    65.609
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    59.787,
+    63.766
+   ]
+  ],
+  "duration_sec": 107.978
+ },
+ "t079": {
+  "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    31.927,
+    39.835
+   ]
+  ],
+  "visual_gt": [
+   [
+    31.927,
+    39.835
+   ]
+  ],
+  "total_gt": [
+   [
+    31.927,
+    39.835
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    31.927,
+    39.835
+   ]
+  ],
+  "duration_sec": 75.221
+ },
+ "t080": {
+  "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q03",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 6.589,
+  "audio_gt": [
+   [
+    49.424,
+    58.671
+   ]
+  ],
+  "visual_gt": [
+   [
+    42.835,
+    52.082
+   ]
+  ],
+  "total_gt": [
+   [
+    42.835,
+    58.671
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    49.424,
+    52.082
+   ]
+  ],
+  "duration_sec": 75.221
+ },
+ "t081": {
+  "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q04",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -4.094,
+  "audio_gt": [
+   [
+    61.671,
+    68.127
+   ]
+  ],
+  "visual_gt": [
+   [
+    65.765,
+    72.221
+   ]
+  ],
+  "total_gt": [
+   [
+    61.671,
+    72.221
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    65.765,
+    68.127
+   ]
+  ],
+  "duration_sec": 75.221
+ },
+ "t082": {
+  "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q01",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 1.574,
+  "audio_gt": [
+   [
+    21.764,
+    28.387
+   ]
+  ],
+  "visual_gt": [
+   [
+    20.19,
+    26.813
+   ]
+  ],
+  "total_gt": [
+   [
+    20.19,
+    28.387
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    21.764,
+    26.813
+   ]
+  ],
+  "duration_sec": 113.657
+ },
+ "t083": {
+  "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q05",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -2.655,
+  "audio_gt": [
+   [
+    64.802,
+    73.347
+   ]
+  ],
+  "visual_gt": [
+   [
+    67.458,
+    76.002
+   ]
+  ],
+  "total_gt": [
+   [
+    64.802,
+    76.002
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    67.458,
+    73.347
+   ]
+  ],
+  "duration_sec": 113.657
+ },
+ "t084": {
+  "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q07",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    94.138,
+    100.569
+   ]
+  ],
+  "visual_gt": [
+   [
+    94.138,
+    100.569
+   ]
+  ],
+  "total_gt": [
+   [
+    94.138,
+    100.569
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    94.138,
+    100.569
+   ]
+  ],
+  "duration_sec": 113.657
+ },
+ "t085": {
+  "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q05",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 2.764,
+  "audio_gt": [
+   [
+    67.249,
+    72.407
+   ]
+  ],
+  "visual_gt": [
+   [
+    64.484,
+    69.642
+   ]
+  ],
+  "total_gt": [
+   [
+    64.484,
+    72.407
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    67.249,
+    69.642
+   ]
+  ],
+  "duration_sec": 75.407
+ },
+ "t086": {
+  "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q02",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    29.162,
+    35.963
+   ]
+  ],
+  "visual_gt": [
+   [
+    29.162,
+    35.963
+   ]
+  ],
+  "total_gt": [
+   [
+    29.162,
+    35.963
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    29.162,
+    35.963
+   ]
+  ],
+  "duration_sec": 75.407
+ },
+ "t087": {
+  "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q03",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -3.683,
+  "audio_gt": [
+   [
+    38.963,
+    44.376
+   ]
+  ],
+  "visual_gt": [
+   [
+    42.646,
+    48.059
+   ]
+  ],
+  "total_gt": [
+   [
+    38.963,
+    48.059
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    42.646,
+    44.376
+   ]
+  ],
+  "duration_sec": 75.407
+ },
+ "t088": {
+  "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q00",
+  "temporal_relation": "audio_delay",
+  "audio_shift_sec": 2.522,
+  "audio_gt": [
+   [
+    5.522,
+    12.964
+   ]
+  ],
+  "visual_gt": [
+   [
+    3.0,
+    10.442
+   ]
+  ],
+  "total_gt": [
+   [
+    3.0,
+    12.964
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    5.522,
+    10.442
+   ]
+  ],
+  "duration_sec": 60.649
+ },
+ "t089": {
+  "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q04",
+  "temporal_relation": "aligned",
+  "audio_shift_sec": 0.0,
+  "audio_gt": [
+   [
+    50.026,
+    57.649
+   ]
+  ],
+  "visual_gt": [
+   [
+    50.026,
+    57.649
+   ]
+  ],
+  "total_gt": [
+   [
+    50.026,
+    57.649
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    50.026,
+    57.649
+   ]
+  ],
+  "duration_sec": 60.649
+ },
+ "t090": {
+  "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q03",
+  "temporal_relation": "audio_lead",
+  "audio_shift_sec": -3.775,
+  "audio_gt": [
+   [
+    37.605,
+    43.251
+   ]
+  ],
+  "visual_gt": [
+   [
+    41.38,
+    47.026
+   ]
+  ],
+  "total_gt": [
+   [
+    37.605,
+    47.026
+   ]
+  ],
+  "av_overlap_gt": [
+   [
+    41.38,
+    43.251
+   ]
+  ],
+  "duration_sec": 60.649
+ }
+}

@@ -1,0 +1,450 @@
+{"participant": "P1", "task_id": "t001", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q02", "intervals": [[22.825, 29.099]], "no_event": false, "elapsed_sec": 133.1, "note": ""}
+{"participant": "P1", "task_id": "t002", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q08", "intervals": [[93.161, 97.525]], "no_event": false, "elapsed_sec": 65.4, "note": ""}
+{"participant": "P1", "task_id": "t003", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q06", "intervals": [[66.895, 71.832]], "no_event": false, "elapsed_sec": 25.2, "note": ""}
+{"participant": "P1", "task_id": "t004", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q00", "intervals": [[4.177, 13.11]], "no_event": false, "elapsed_sec": 36.4, "note": ""}
+{"participant": "P1", "task_id": "t005", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q05", "intervals": [[66.02, 74.146]], "no_event": false, "elapsed_sec": 60.5, "note": ""}
+{"participant": "P1", "task_id": "t006", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q06", "intervals": [[83.15, 87.776]], "no_event": false, "elapsed_sec": 24.7, "note": ""}
+{"participant": "P1", "task_id": "t007", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q07", "intervals": [[95.093, 102.497]], "no_event": false, "elapsed_sec": 82.9, "note": ""}
+{"participant": "P1", "task_id": "t008", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q01", "intervals": [[15.371, 17.948]], "no_event": false, "elapsed_sec": 51.8, "note": ""}
+{"participant": "P1", "task_id": "t009", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q00", "intervals": [[3.482, 8.086]], "no_event": false, "elapsed_sec": 18.6, "note": ""}
+{"participant": "P1", "task_id": "t010", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q06", "intervals": [[86.342, 94.781]], "no_event": false, "elapsed_sec": 96.8, "note": ""}
+{"participant": "P1", "task_id": "t011", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q05", "intervals": [[74.485, 74.617], [74.662, 83.109]], "no_event": false, "elapsed_sec": 33.7, "note": ""}
+{"participant": "P1", "task_id": "t012", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q01", "intervals": [[17.883, 24.983]], "no_event": false, "elapsed_sec": 26.8, "note": ""}
+{"participant": "P1", "task_id": "t013", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q04", "intervals": [[51.238, 59.299]], "no_event": false, "elapsed_sec": 109.1, "note": ""}
+{"participant": "P1", "task_id": "t014", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q08", "intervals": [[101.387, 110.767]], "no_event": false, "elapsed_sec": 42.4, "note": ""}
+{"participant": "P1", "task_id": "t015", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q07", "intervals": [[89.647, 96.557]], "no_event": false, "elapsed_sec": 67.1, "note": ""}
+{"participant": "P1", "task_id": "t016", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q05", "intervals": [[74.398, 82.023]], "no_event": false, "elapsed_sec": 46.5, "note": ""}
+{"participant": "P1", "task_id": "t017", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q07", "intervals": [[98.861, 107.563]], "no_event": false, "elapsed_sec": 45.0, "note": ""}
+{"participant": "P1", "task_id": "t018", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q01", "intervals": [[18.952, 24.151]], "no_event": false, "elapsed_sec": 36.9, "note": ""}
+{"participant": "P1", "task_id": "t019", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q02", "intervals": [[35.953, 44.146]], "no_event": false, "elapsed_sec": 44.3, "note": ""}
+{"participant": "P1", "task_id": "t020", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q04", "intervals": [], "no_event": true, "elapsed_sec": 124.2, "note": "55초-65초에 해당하는거 같은데 55초 초반에 어떤 소리가 들리는데 까치 소리가 아니라서 없음으로 체크함"}
+{"participant": "P1", "task_id": "t021", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q05", "intervals": [[71.97, 76.891]], "no_event": false, "elapsed_sec": 22.7, "note": ""}
+{"participant": "P1", "task_id": "t022", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q03", "intervals": [[41.289, 49.241]], "no_event": false, "elapsed_sec": 45.9, "note": ""}
+{"participant": "P1", "task_id": "t023", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q01", "intervals": [[19.115, 26.787]], "no_event": false, "elapsed_sec": 42.7, "note": ""}
+{"participant": "P1", "task_id": "t024", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q00", "intervals": [[3.139, 10.575]], "no_event": false, "elapsed_sec": 42.9, "note": ""}
+{"participant": "P1", "task_id": "t025", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q03", "intervals": [[46.699, 55.746]], "no_event": false, "elapsed_sec": 1204.7, "note": ""}
+{"participant": "P1", "task_id": "t026", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q00", "intervals": [[6.23, 8.142], [11.027, 12.888]], "no_event": false, "elapsed_sec": 51.4, "note": ""}
+{"participant": "P1", "task_id": "t027", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q05", "intervals": [[75.801, 84.116]], "no_event": false, "elapsed_sec": 29.2, "note": ""}
+{"participant": "P1", "task_id": "t028", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q06", "intervals": [[33.047, 34.706], [71.561, 78.171]], "no_event": false, "elapsed_sec": 72.8, "note": ""}
+{"participant": "P1", "task_id": "t029", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q01", "intervals": [[16.469, 20.419]], "no_event": false, "elapsed_sec": 30.7, "note": ""}
+{"participant": "P1", "task_id": "t030", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q00", "intervals": [[5.557, 12.24], [110.924, 112.627]], "no_event": false, "elapsed_sec": 34.1, "note": ""}
+{"participant": "P1", "task_id": "t031", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q07", "intervals": [[73.981, 91.209]], "no_event": false, "elapsed_sec": 783.9, "note": ""}
+{"participant": "P1", "task_id": "t032", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q05", "intervals": [[65.378, 70.061]], "no_event": false, "elapsed_sec": 133.9, "note": ""}
+{"participant": "P1", "task_id": "t033", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q01", "intervals": [[14.034, 19.091]], "no_event": false, "elapsed_sec": 16.2, "note": ""}
+{"participant": "P1", "task_id": "t034", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q02", "intervals": [[28.077, 38.887]], "no_event": false, "elapsed_sec": 78.8, "note": ""}
+{"participant": "P1", "task_id": "t035", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q01", "intervals": [[15.601, 24.087]], "no_event": false, "elapsed_sec": 26.8, "note": ""}
+{"participant": "P1", "task_id": "t036", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q04", "intervals": [[52.761, 62.053]], "no_event": false, "elapsed_sec": 53.3, "note": ""}
+{"participant": "P1", "task_id": "t037", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q06", "intervals": [[96.776, 100.88]], "no_event": false, "elapsed_sec": 47.5, "note": ""}
+{"participant": "P1", "task_id": "t038", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q00", "intervals": [[25.887, 41.132]], "no_event": false, "elapsed_sec": 29.5, "note": ""}
+{"participant": "P1", "task_id": "t039", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q03", "intervals": [[44.794, 52.184]], "no_event": false, "elapsed_sec": 32.1, "note": ""}
+{"participant": "P1", "task_id": "t040", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q01", "intervals": [[21.388, 29.037]], "no_event": false, "elapsed_sec": 62.7, "note": ""}
+{"participant": "P1", "task_id": "t041", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q03", "intervals": [], "no_event": true, "elapsed_sec": 53.6, "note": "없음"}
+{"participant": "P1", "task_id": "t042", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q04", "intervals": [[60.129, 68.951]], "no_event": false, "elapsed_sec": 29.6, "note": ""}
+{"participant": "P1", "task_id": "t043", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q03", "intervals": [[34.11, 48.211]], "no_event": false, "elapsed_sec": 37.7, "note": ""}
+{"participant": "P1", "task_id": "t044", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q07", "intervals": [[87.959, 98.099]], "no_event": false, "elapsed_sec": 38.1, "note": ""}
+{"participant": "P1", "task_id": "t045", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q08", "intervals": [[101.678, 108.825]], "no_event": false, "elapsed_sec": 43.6, "note": ""}
+{"participant": "P1", "task_id": "t046", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q01", "intervals": [[21.02, 28.394]], "no_event": false, "elapsed_sec": 48.2, "note": ""}
+{"participant": "P1", "task_id": "t047", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q00", "intervals": [[3.465, 13.956]], "no_event": false, "elapsed_sec": 55.2, "note": ""}
+{"participant": "P1", "task_id": "t048", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q03", "intervals": [[43.59, 48.628]], "no_event": false, "elapsed_sec": 72.3, "note": ""}
+{"participant": "P1", "task_id": "t049", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q01", "intervals": [[20.248, 29.021]], "no_event": false, "elapsed_sec": 24.3, "note": ""}
+{"participant": "P1", "task_id": "t050", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q02", "intervals": [[32.486, 41.138]], "no_event": false, "elapsed_sec": 29.4, "note": ""}
+{"participant": "P1", "task_id": "t051", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q00", "intervals": [[2.98, 16.456]], "no_event": false, "elapsed_sec": 29.6, "note": ""}
+{"participant": "P1", "task_id": "t052", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q07", "intervals": [[91.202, 98.816]], "no_event": false, "elapsed_sec": 60.2, "note": ""}
+{"participant": "P1", "task_id": "t053", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q00", "intervals": [[5.858, 11.828]], "no_event": false, "elapsed_sec": 19.3, "note": ""}
+{"participant": "P1", "task_id": "t054", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q02", "intervals": [[26.259, 32.716], [41.411, 46.142]], "no_event": false, "elapsed_sec": 71.6, "note": ""}
+{"participant": "P1", "task_id": "t055", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.195, 37.901]], "no_event": false, "elapsed_sec": 77.2, "note": ""}
+{"participant": "P1", "task_id": "t056", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q03", "intervals": [[41.91, 51.261]], "no_event": false, "elapsed_sec": 29.2, "note": ""}
+{"participant": "P1", "task_id": "t057", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q05", "intervals": [[65.31, 76.973]], "no_event": false, "elapsed_sec": 27.7, "note": ""}
+{"participant": "P1", "task_id": "t058", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q00", "intervals": [[3.258, 13.807]], "no_event": false, "elapsed_sec": 32.5, "note": ""}
+{"participant": "P1", "task_id": "t059", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q04", "intervals": [], "no_event": true, "elapsed_sec": 39.0, "note": ""}
+{"participant": "P1", "task_id": "t060", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q05", "intervals": [[70.47, 81.522]], "no_event": false, "elapsed_sec": 21.1, "note": ""}
+{"participant": "P1", "task_id": "t061", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q01", "intervals": [[18.476, 25.045]], "no_event": false, "elapsed_sec": 62.4, "note": ""}
+{"participant": "P1", "task_id": "t062", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q02", "intervals": [[28.86, 37.796]], "no_event": false, "elapsed_sec": 23.3, "note": ""}
+{"participant": "P1", "task_id": "t063", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q03", "intervals": [[41.035, 48.72]], "no_event": false, "elapsed_sec": 28.7, "note": ""}
+{"participant": "P1", "task_id": "t064", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q07", "intervals": [[84.877, 95.853]], "no_event": false, "elapsed_sec": 80.5, "note": ""}
+{"participant": "P1", "task_id": "t065", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q06", "intervals": [[72.058, 81.605]], "no_event": false, "elapsed_sec": 24.3, "note": ""}
+{"participant": "P1", "task_id": "t066", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q08", "intervals": [[101.997, 108.223]], "no_event": false, "elapsed_sec": 26.5, "note": ""}
+{"participant": "P1", "task_id": "t067", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q03", "intervals": [[37.456, 43.903]], "no_event": false, "elapsed_sec": 37.5, "note": ""}
+{"participant": "P1", "task_id": "t068", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q05", "intervals": [[63.368, 69.432], [73.395, 84.189]], "no_event": false, "elapsed_sec": 55.5, "note": ""}
+{"participant": "P1", "task_id": "t069", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q08", "intervals": [[103.965, 107.487]], "no_event": false, "elapsed_sec": 33.3, "note": ""}
+{"participant": "P1", "task_id": "t070", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q02", "intervals": [[25.748, 31.617]], "no_event": false, "elapsed_sec": 21.4, "note": ""}
+{"participant": "P1", "task_id": "t071", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q01", "intervals": [[13.627, 22.702]], "no_event": false, "elapsed_sec": 31.1, "note": ""}
+{"participant": "P1", "task_id": "t072", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q00", "intervals": [[2.876, 10.085]], "no_event": false, "elapsed_sec": 14.8, "note": ""}
+{"participant": "P1", "task_id": "t073", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q07", "intervals": [[88.139, 94.641]], "no_event": false, "elapsed_sec": 44.7, "note": ""}
+{"participant": "P1", "task_id": "t074", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q02", "intervals": [[28.832, 34.338]], "no_event": false, "elapsed_sec": 17.7, "note": ""}
+{"participant": "P1", "task_id": "t075", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q04", "intervals": [[48.201, 61.073]], "no_event": false, "elapsed_sec": 34.8, "note": ""}
+{"participant": "P1", "task_id": "t076", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q06", "intervals": [], "no_event": true, "elapsed_sec": 36.5, "note": "플룻이 없음"}
+{"participant": "P1", "task_id": "t077", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q02", "intervals": [[26.905, 33.331]], "no_event": false, "elapsed_sec": 20.7, "note": ""}
+{"participant": "P1", "task_id": "t078", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q05", "intervals": [[57.988, 65.298]], "no_event": false, "elapsed_sec": 23.3, "note": ""}
+{"participant": "P1", "task_id": "t079", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q02", "intervals": [[32.725, 39.182]], "no_event": false, "elapsed_sec": 26.1, "note": ""}
+{"participant": "P1", "task_id": "t080", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q03", "intervals": [[43.283, 58.851]], "no_event": false, "elapsed_sec": 37.8, "note": ""}
+{"participant": "P1", "task_id": "t081", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q04", "intervals": [[62.081, 72.4]], "no_event": false, "elapsed_sec": 19.5, "note": ""}
+{"participant": "P1", "task_id": "t082", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q01", "intervals": [[21.385, 27.635]], "no_event": false, "elapsed_sec": 31.7, "note": ""}
+{"participant": "P1", "task_id": "t083", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q05", "intervals": [[65.052, 75.996]], "no_event": false, "elapsed_sec": 30.9, "note": ""}
+{"participant": "P1", "task_id": "t084", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q07", "intervals": [[94.481, 100.78]], "no_event": false, "elapsed_sec": 20.6, "note": ""}
+{"participant": "P1", "task_id": "t085", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q05", "intervals": [[64.809, 72.221]], "no_event": false, "elapsed_sec": 44.8, "note": ""}
+{"participant": "P1", "task_id": "t086", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q02", "intervals": [[29.42, 35.947]], "no_event": false, "elapsed_sec": 27.8, "note": ""}
+{"participant": "P1", "task_id": "t087", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q03", "intervals": [[42.901, 48.022]], "no_event": false, "elapsed_sec": 21.8, "note": ""}
+{"participant": "P1", "task_id": "t088", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q00", "intervals": [[3.562, 13.004]], "no_event": false, "elapsed_sec": 35.3, "note": ""}
+{"participant": "P1", "task_id": "t089", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q04", "intervals": [[50.351, 57.221]], "no_event": false, "elapsed_sec": 16.4, "note": ""}
+{"participant": "P1", "task_id": "t090", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q03", "intervals": [[38.417, 47.149]], "no_event": false, "elapsed_sec": 715.5, "note": ""}
+{"participant": "P2", "task_id": "t001", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q02", "intervals": [[23.56, 28.779]], "no_event": false, "elapsed_sec": 154.8, "note": ""}
+{"participant": "P2", "task_id": "t002", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q08", "intervals": [[91.183, 98.163]], "no_event": false, "elapsed_sec": 147.8, "note": ""}
+{"participant": "P2", "task_id": "t003", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q06", "intervals": [[66.874, 72.084]], "no_event": false, "elapsed_sec": 200.7, "note": ""}
+{"participant": "P2", "task_id": "t004", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q00", "intervals": [[3.447, 12.957]], "no_event": false, "elapsed_sec": 49.8, "note": ""}
+{"participant": "P2", "task_id": "t005", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q05", "intervals": [[65.873, 79.754]], "no_event": false, "elapsed_sec": 75.9, "note": ""}
+{"participant": "P2", "task_id": "t006", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q06", "intervals": [[83.515, 87.726]], "no_event": false, "elapsed_sec": 24.8, "note": ""}
+{"participant": "P2", "task_id": "t007", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q07", "intervals": [[93.259, 102.652]], "no_event": false, "elapsed_sec": 73.2, "note": ""}
+{"participant": "P2", "task_id": "t008", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q01", "intervals": [[13.419, 18.762]], "no_event": false, "elapsed_sec": 33.0, "note": ""}
+{"participant": "P2", "task_id": "t009", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q00", "intervals": [[3.407, 9.968]], "no_event": false, "elapsed_sec": 21.2, "note": ""}
+{"participant": "P2", "task_id": "t010", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q06", "intervals": [[86.962, 95.281]], "no_event": false, "elapsed_sec": 68.0, "note": ""}
+{"participant": "P2", "task_id": "t011", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q05", "intervals": [[74.329, 83.457]], "no_event": false, "elapsed_sec": 45.4, "note": ""}
+{"participant": "P2", "task_id": "t012", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q01", "intervals": [[18.381, 28.036]], "no_event": false, "elapsed_sec": 69.5, "note": ""}
+{"participant": "P2", "task_id": "t013", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q04", "intervals": [[51.436, 62.987]], "no_event": false, "elapsed_sec": 101.1, "note": ""}
+{"participant": "P2", "task_id": "t014", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q08", "intervals": [[100.308, 110.457]], "no_event": false, "elapsed_sec": 70.6, "note": ""}
+{"participant": "P2", "task_id": "t015", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q07", "intervals": [[89.668, 97.055]], "no_event": false, "elapsed_sec": 55.1, "note": ""}
+{"participant": "P2", "task_id": "t016", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q05", "intervals": [[67.455, 83.159]], "no_event": false, "elapsed_sec": 48.9, "note": ""}
+{"participant": "P2", "task_id": "t017", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q07", "intervals": [[98.915, 107.604]], "no_event": false, "elapsed_sec": 45.1, "note": ""}
+{"participant": "P2", "task_id": "t018", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q01", "intervals": [[19.387, 26.433]], "no_event": false, "elapsed_sec": 42.0, "note": ""}
+{"participant": "P2", "task_id": "t019", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q02", "intervals": [[30.196, 44.263]], "no_event": false, "elapsed_sec": 46.2, "note": ""}
+{"participant": "P2", "task_id": "t020", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q04", "intervals": [[47.924, 55.117]], "no_event": false, "elapsed_sec": 35.8, "note": ""}
+{"participant": "P2", "task_id": "t021", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q05", "intervals": [[72.017, 77.321]], "no_event": false, "elapsed_sec": 53.8, "note": ""}
+{"participant": "P2", "task_id": "t022", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q03", "intervals": [[42.018, 48.072]], "no_event": false, "elapsed_sec": 86.7, "note": ""}
+{"participant": "P2", "task_id": "t023", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q01", "intervals": [[17.089, 26.556]], "no_event": false, "elapsed_sec": 34.3, "note": ""}
+{"participant": "P2", "task_id": "t024", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q00", "intervals": [[3.022, 13.762]], "no_event": false, "elapsed_sec": 20.0, "note": ""}
+{"participant": "P2", "task_id": "t025", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q03", "intervals": [[46.779, 58.232]], "no_event": false, "elapsed_sec": 32.3, "note": ""}
+{"participant": "P2", "task_id": "t026", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q00", "intervals": [[3.444, 12.88]], "no_event": false, "elapsed_sec": 17.4, "note": ""}
+{"participant": "P2", "task_id": "t027", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q05", "intervals": [[69.702, 84.212]], "no_event": false, "elapsed_sec": 29.9, "note": ""}
+{"participant": "P2", "task_id": "t028", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q06", "intervals": [[32.008, 34.209], [74.405, 84.484]], "no_event": false, "elapsed_sec": 164.0, "note": ""}
+{"participant": "P2", "task_id": "t029", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q01", "intervals": [[15.622, 20.551]], "no_event": false, "elapsed_sec": 25.7, "note": ""}
+{"participant": "P2", "task_id": "t030", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q00", "intervals": [[3.517, 13.182]], "no_event": false, "elapsed_sec": 17.8, "note": ""}
+{"participant": "P2", "task_id": "t031", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q07", "intervals": [[74.486, 90.501]], "no_event": false, "elapsed_sec": 61.2, "note": ""}
+{"participant": "P2", "task_id": "t032", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q05", "intervals": [], "no_event": true, "elapsed_sec": 63.5, "note": ""}
+{"participant": "P2", "task_id": "t033", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q01", "intervals": [], "no_event": true, "elapsed_sec": 77.5, "note": ""}
+{"participant": "P2", "task_id": "t034", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q02", "intervals": [[27.468, 38.03]], "no_event": false, "elapsed_sec": 35.0, "note": ""}
+{"participant": "P2", "task_id": "t035", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q01", "intervals": [[15.235, 24.373]], "no_event": false, "elapsed_sec": 28.7, "note": ""}
+{"participant": "P2", "task_id": "t036", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q04", "intervals": [[49.303, 62.109]], "no_event": false, "elapsed_sec": 49.7, "note": ""}
+{"participant": "P2", "task_id": "t037", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q06", "intervals": [[35.375, 43.677]], "no_event": false, "elapsed_sec": 40.0, "note": ""}
+{"participant": "P2", "task_id": "t038", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q00", "intervals": [[25.145, 40.928]], "no_event": false, "elapsed_sec": 29.9, "note": ""}
+{"participant": "P2", "task_id": "t039", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q03", "intervals": [[44.733, 52.763]], "no_event": false, "elapsed_sec": 33.8, "note": ""}
+{"participant": "P2", "task_id": "t040", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q01", "intervals": [[21.324, 29.318]], "no_event": false, "elapsed_sec": 25.2, "note": ""}
+{"participant": "P2", "task_id": "t041", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q03", "intervals": [[48.453, 57.291]], "no_event": false, "elapsed_sec": 41.6, "note": ""}
+{"participant": "P2", "task_id": "t042", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q04", "intervals": [[59.838, 69.445]], "no_event": false, "elapsed_sec": 27.5, "note": ""}
+{"participant": "P2", "task_id": "t043", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q03", "intervals": [[33.677, 49.04]], "no_event": false, "elapsed_sec": 39.9, "note": ""}
+{"participant": "P2", "task_id": "t044", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q07", "intervals": [[87.834, 97.905]], "no_event": false, "elapsed_sec": 35.7, "note": ""}
+{"participant": "P2", "task_id": "t045", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q08", "intervals": [[101.138, 109.561]], "no_event": false, "elapsed_sec": 37.4, "note": ""}
+{"participant": "P2", "task_id": "t046", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q01", "intervals": [[17.758, 28.649]], "no_event": false, "elapsed_sec": 36.7, "note": ""}
+{"participant": "P2", "task_id": "t047", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q00", "intervals": [[3.258, 14.353]], "no_event": false, "elapsed_sec": 28.2, "note": ""}
+{"participant": "P2", "task_id": "t048", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q03", "intervals": [[48.077, 48.512]], "no_event": false, "elapsed_sec": 57.9, "note": ""}
+{"participant": "P2", "task_id": "t049", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q01", "intervals": [[19.818, 29.194]], "no_event": false, "elapsed_sec": 31.2, "note": ""}
+{"participant": "P2", "task_id": "t050", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q02", "intervals": [[32.342, 42.179]], "no_event": false, "elapsed_sec": 40.5, "note": ""}
+{"participant": "P2", "task_id": "t051", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q00", "intervals": [[3.296, 16.474]], "no_event": false, "elapsed_sec": 14.8, "note": ""}
+{"participant": "P2", "task_id": "t052", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q07", "intervals": [[91.095, 106.198]], "no_event": false, "elapsed_sec": 34.0, "note": ""}
+{"participant": "P2", "task_id": "t053", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q00", "intervals": [[5.386, 11.777]], "no_event": false, "elapsed_sec": 23.4, "note": ""}
+{"participant": "P2", "task_id": "t054", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q02", "intervals": [[26.055, 33.066]], "no_event": false, "elapsed_sec": 23.2, "note": ""}
+{"participant": "P2", "task_id": "t055", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.726, 37.395]], "no_event": false, "elapsed_sec": 31.8, "note": ""}
+{"participant": "P2", "task_id": "t056", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q03", "intervals": [[41.097, 51.464]], "no_event": false, "elapsed_sec": 25.5, "note": ""}
+{"participant": "P2", "task_id": "t057", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q05", "intervals": [[65.386, 77.114]], "no_event": false, "elapsed_sec": 31.0, "note": ""}
+{"participant": "P2", "task_id": "t058", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q00", "intervals": [[3.207, 16.137]], "no_event": false, "elapsed_sec": 23.6, "note": ""}
+{"participant": "P2", "task_id": "t059", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q04", "intervals": [], "no_event": true, "elapsed_sec": 62.5, "note": ""}
+{"participant": "P2", "task_id": "t060", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q05", "intervals": [[67.701, 81.556]], "no_event": false, "elapsed_sec": 39.0, "note": ""}
+{"participant": "P2", "task_id": "t061", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q01", "intervals": [[20.741, 24.722]], "no_event": false, "elapsed_sec": 60.0, "note": ""}
+{"participant": "P2", "task_id": "t062", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q02", "intervals": [[29.423, 37.882]], "no_event": false, "elapsed_sec": 23.8, "note": ""}
+{"participant": "P2", "task_id": "t063", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q03", "intervals": [[41.122, 48.151]], "no_event": false, "elapsed_sec": 17.8, "note": ""}
+{"participant": "P2", "task_id": "t064", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q07", "intervals": [[85.126, 96.062]], "no_event": false, "elapsed_sec": 47.5, "note": ""}
+{"participant": "P2", "task_id": "t065", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q06", "intervals": [[72.399, 81.749]], "no_event": false, "elapsed_sec": 25.2, "note": ""}
+{"participant": "P2", "task_id": "t066", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q08", "intervals": [[31.736, 37.721]], "no_event": false, "elapsed_sec": 25.9, "note": ""}
+{"participant": "P2", "task_id": "t067", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q03", "intervals": [[36.867, 44.981]], "no_event": false, "elapsed_sec": 24.1, "note": ""}
+{"participant": "P2", "task_id": "t068", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q05", "intervals": [[101.032, 108.244]], "no_event": false, "elapsed_sec": 49.1, "note": ""}
+{"participant": "P2", "task_id": "t069", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q08", "intervals": [[33.772, 37.405]], "no_event": false, "elapsed_sec": 14.4, "note": ""}
+{"participant": "P2", "task_id": "t070", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q02", "intervals": [[25.757, 31.686]], "no_event": false, "elapsed_sec": 21.8, "note": ""}
+{"participant": "P2", "task_id": "t071", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q01", "intervals": [[13.325, 23.378]], "no_event": false, "elapsed_sec": 49.2, "note": ""}
+{"participant": "P2", "task_id": "t072", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q00", "intervals": [[3.475, 9.936]], "no_event": false, "elapsed_sec": 15.3, "note": ""}
+{"participant": "P2", "task_id": "t073", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q07", "intervals": [[87.582, 95.39]], "no_event": false, "elapsed_sec": 73.2, "note": ""}
+{"participant": "P2", "task_id": "t074", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q02", "intervals": [[28.35, 34.779]], "no_event": false, "elapsed_sec": 18.2, "note": ""}
+{"participant": "P2", "task_id": "t075", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q04", "intervals": [[48.076, 60.77]], "no_event": false, "elapsed_sec": 41.5, "note": ""}
+{"participant": "P2", "task_id": "t076", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q06", "intervals": [[68.962, 80.316]], "no_event": false, "elapsed_sec": 65.6, "note": ""}
+{"participant": "P2", "task_id": "t077", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q02", "intervals": [[26.094, 33.264]], "no_event": false, "elapsed_sec": 19.8, "note": ""}
+{"participant": "P2", "task_id": "t078", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q05", "intervals": [[58.938, 66.89]], "no_event": false, "elapsed_sec": 31.9, "note": ""}
+{"participant": "P2", "task_id": "t079", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q02", "intervals": [[31.809, 39.851]], "no_event": false, "elapsed_sec": 22.9, "note": ""}
+{"participant": "P2", "task_id": "t080", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q03", "intervals": [[43.194, 59.162]], "no_event": false, "elapsed_sec": 33.6, "note": ""}
+{"participant": "P2", "task_id": "t081", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q04", "intervals": [[61.533, 72.776]], "no_event": false, "elapsed_sec": 24.4, "note": ""}
+{"participant": "P2", "task_id": "t082", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q01", "intervals": [[20.731, 28.434]], "no_event": false, "elapsed_sec": 28.5, "note": ""}
+{"participant": "P2", "task_id": "t083", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q05", "intervals": [[65.164, 76.035]], "no_event": false, "elapsed_sec": 27.4, "note": ""}
+{"participant": "P2", "task_id": "t084", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q07", "intervals": [[93.999, 100.285]], "no_event": false, "elapsed_sec": 28.3, "note": ""}
+{"participant": "P2", "task_id": "t085", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q05", "intervals": [[64.762, 72.197]], "no_event": false, "elapsed_sec": 39.9, "note": ""}
+{"participant": "P2", "task_id": "t086", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q02", "intervals": [[29.262, 35.978]], "no_event": false, "elapsed_sec": 32.1, "note": ""}
+{"participant": "P2", "task_id": "t087", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q03", "intervals": [[42.937, 47.706]], "no_event": false, "elapsed_sec": 21.4, "note": ""}
+{"participant": "P2", "task_id": "t088", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q00", "intervals": [[3.458, 12.88]], "no_event": false, "elapsed_sec": 16.1, "note": ""}
+{"participant": "P2", "task_id": "t089", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q04", "intervals": [[11.016, 17.397]], "no_event": false, "elapsed_sec": 18.8, "note": ""}
+{"participant": "P2", "task_id": "t090", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q03", "intervals": [[41.748, 46.635]], "no_event": false, "elapsed_sec": 23.8, "note": ""}
+{"participant": "P3", "task_id": "t001", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q02", "intervals": [[12.051, 17.03], [24.75, 30.407], [79.436, 87.686]], "no_event": false, "elapsed_sec": 179.7, "note": ""}
+{"participant": "P3", "task_id": "t002", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q08", "intervals": [[91.134, 98.235]], "no_event": false, "elapsed_sec": 51.3, "note": ""}
+{"participant": "P3", "task_id": "t003", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q06", "intervals": [[67.326, 73.72]], "no_event": false, "elapsed_sec": 67.3, "note": ""}
+{"participant": "P3", "task_id": "t004", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q00", "intervals": [[4.258, 13.383], [13.542, 19.784]], "no_event": false, "elapsed_sec": 135.0, "note": ""}
+{"participant": "P3", "task_id": "t005", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q05", "intervals": [[47.529, 50.836], [55.068, 63.002], [66.917, 80.194]], "no_event": false, "elapsed_sec": 106.4, "note": ""}
+{"participant": "P3", "task_id": "t006", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q06", "intervals": [[82.496, 88.288]], "no_event": false, "elapsed_sec": 27.9, "note": ""}
+{"participant": "P3", "task_id": "t007", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q07", "intervals": [[93.195, 103.595]], "no_event": false, "elapsed_sec": 27.9, "note": ""}
+{"participant": "P3", "task_id": "t008", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q01", "intervals": [[14.262, 20.055]], "no_event": false, "elapsed_sec": 36.7, "note": ""}
+{"participant": "P3", "task_id": "t009", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q00", "intervals": [[3.286, 11.112], [46.004, 51.56], [103.053, 106.373]], "no_event": false, "elapsed_sec": 159.0, "note": ""}
+{"participant": "P3", "task_id": "t010", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q06", "intervals": [[86.636, 96.308]], "no_event": false, "elapsed_sec": 73.4, "note": ""}
+{"participant": "P3", "task_id": "t011", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q05", "intervals": [[66.39, 76.825]], "no_event": false, "elapsed_sec": 44.7, "note": ""}
+{"participant": "P3", "task_id": "t012", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q01", "intervals": [[18.305, 27.7]], "no_event": false, "elapsed_sec": 50.2, "note": ""}
+{"participant": "P3", "task_id": "t013", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q04", "intervals": [[51.76, 62.773]], "no_event": false, "elapsed_sec": 62.9, "note": ""}
+{"participant": "P3", "task_id": "t014", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q08", "intervals": [[99.915, 110.994]], "no_event": false, "elapsed_sec": 63.2, "note": ""}
+{"participant": "P3", "task_id": "t015", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q07", "intervals": [[89.133, 96.971]], "no_event": false, "elapsed_sec": 79.5, "note": ""}
+{"participant": "P3", "task_id": "t016", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q05", "intervals": [[67.307, 83.07]], "no_event": false, "elapsed_sec": 55.6, "note": ""}
+{"participant": "P3", "task_id": "t017", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q07", "intervals": [[98.801, 107.15]], "no_event": false, "elapsed_sec": 27.5, "note": ""}
+{"participant": "P3", "task_id": "t018", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q01", "intervals": [[18.31, 26.53]], "no_event": false, "elapsed_sec": 32.3, "note": ""}
+{"participant": "P3", "task_id": "t019", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.88, 44.378]], "no_event": false, "elapsed_sec": 45.3, "note": ""}
+{"participant": "P3", "task_id": "t020", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q04", "intervals": [[47.846, 54.478]], "no_event": false, "elapsed_sec": 55.5, "note": ""}
+{"participant": "P3", "task_id": "t021", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q05", "intervals": [[71.419, 76.749]], "no_event": false, "elapsed_sec": 35.1, "note": ""}
+{"participant": "P3", "task_id": "t022", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q03", "intervals": [[41.682, 49.145]], "no_event": false, "elapsed_sec": 68.1, "note": ""}
+{"participant": "P3", "task_id": "t023", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q01", "intervals": [[17.149, 26.28]], "no_event": false, "elapsed_sec": 49.7, "note": ""}
+{"participant": "P3", "task_id": "t024", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q00", "intervals": [[2.898, 13.517]], "no_event": false, "elapsed_sec": 45.0, "note": ""}
+{"participant": "P3", "task_id": "t025", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q03", "intervals": [[46.677, 57.987]], "no_event": false, "elapsed_sec": 38.3, "note": ""}
+{"participant": "P3", "task_id": "t026", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q00", "intervals": [[4.691, 12.202]], "no_event": false, "elapsed_sec": 23.4, "note": ""}
+{"participant": "P3", "task_id": "t027", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q05", "intervals": [[69.872, 84.117]], "no_event": false, "elapsed_sec": 28.0, "note": ""}
+{"participant": "P3", "task_id": "t028", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q06", "intervals": [], "no_event": true, "elapsed_sec": 68.4, "note": ""}
+{"participant": "P3", "task_id": "t029", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q01", "intervals": [[16.08, 20.74]], "no_event": false, "elapsed_sec": 24.1, "note": ""}
+{"participant": "P3", "task_id": "t030", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q00", "intervals": [[3.479, 12.766]], "no_event": false, "elapsed_sec": 20.2, "note": ""}
+{"participant": "P3", "task_id": "t031", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q07", "intervals": [[74.927, 90.774]], "no_event": false, "elapsed_sec": 77.4, "note": ""}
+{"participant": "P3", "task_id": "t032", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q05", "intervals": [[51.822, 61.778]], "no_event": false, "elapsed_sec": 46.7, "note": ""}
+{"participant": "P3", "task_id": "t033", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q01", "intervals": [], "no_event": true, "elapsed_sec": 31.0, "note": ""}
+{"participant": "P3", "task_id": "t034", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q02", "intervals": [[27.94, 37.574]], "no_event": false, "elapsed_sec": 47.0, "note": ""}
+{"participant": "P3", "task_id": "t035", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q01", "intervals": [[15.904, 25.032]], "no_event": false, "elapsed_sec": 23.1, "note": ""}
+{"participant": "P3", "task_id": "t036", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q04", "intervals": [[52.846, 60.963]], "no_event": false, "elapsed_sec": 25.1, "note": ""}
+{"participant": "P3", "task_id": "t037", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q06", "intervals": [], "no_event": true, "elapsed_sec": 31.4, "note": ""}
+{"participant": "P3", "task_id": "t038", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q00", "intervals": [[2.965, 12.449]], "no_event": false, "elapsed_sec": 21.5, "note": ""}
+{"participant": "P3", "task_id": "t039", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q03", "intervals": [[44.979, 52.466]], "no_event": false, "elapsed_sec": 88.1, "note": ""}
+{"participant": "P3", "task_id": "t040", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q01", "intervals": [[19.908, 29.03]], "no_event": false, "elapsed_sec": 21.6, "note": ""}
+{"participant": "P3", "task_id": "t041", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q03", "intervals": [], "no_event": true, "elapsed_sec": 76.3, "note": ""}
+{"participant": "P3", "task_id": "t042", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q04", "intervals": [[60.444, 69.316]], "no_event": false, "elapsed_sec": 21.5, "note": ""}
+{"participant": "P3", "task_id": "t043", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q03", "intervals": [[34.14, 48.888]], "no_event": false, "elapsed_sec": 38.7, "note": ""}
+{"participant": "P3", "task_id": "t044", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q07", "intervals": [[87.017, 97.579]], "no_event": false, "elapsed_sec": 27.7, "note": ""}
+{"participant": "P3", "task_id": "t045", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q08", "intervals": [[101.405, 109.025]], "no_event": false, "elapsed_sec": 35.5, "note": ""}
+{"participant": "P3", "task_id": "t046", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q01", "intervals": [], "no_event": true, "elapsed_sec": 26.9, "note": ""}
+{"participant": "P3", "task_id": "t047", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q00", "intervals": [[3.215, 14.038]], "no_event": false, "elapsed_sec": 25.4, "note": ""}
+{"participant": "P3", "task_id": "t048", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q03", "intervals": [[43.789, 48.506]], "no_event": false, "elapsed_sec": 27.5, "note": ""}
+{"participant": "P3", "task_id": "t049", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q01", "intervals": [[20.016, 29.05]], "no_event": false, "elapsed_sec": 23.6, "note": ""}
+{"participant": "P3", "task_id": "t050", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q02", "intervals": [[33.171, 41.889]], "no_event": false, "elapsed_sec": 31.9, "note": ""}
+{"participant": "P3", "task_id": "t051", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q00", "intervals": [[2.74, 16.439]], "no_event": false, "elapsed_sec": 21.7, "note": ""}
+{"participant": "P3", "task_id": "t052", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q07", "intervals": [[90.456, 106.089]], "no_event": false, "elapsed_sec": 37.1, "note": ""}
+{"participant": "P3", "task_id": "t053", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q00", "intervals": [], "no_event": true, "elapsed_sec": 12.0, "note": ""}
+{"participant": "P3", "task_id": "t054", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q02", "intervals": [[42.123, 46.294]], "no_event": false, "elapsed_sec": 20.8, "note": ""}
+{"participant": "P3", "task_id": "t055", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.607, 37.597]], "no_event": false, "elapsed_sec": 28.6, "note": ""}
+{"participant": "P3", "task_id": "t056", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q03", "intervals": [[41.231, 50.759]], "no_event": false, "elapsed_sec": 26.7, "note": ""}
+{"participant": "P3", "task_id": "t057", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q05", "intervals": [[65.201, 76.872]], "no_event": false, "elapsed_sec": 23.5, "note": ""}
+{"participant": "P3", "task_id": "t058", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q00", "intervals": [[3.483, 15.711]], "no_event": false, "elapsed_sec": 43.6, "note": ""}
+{"participant": "P3", "task_id": "t059", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q04", "intervals": [], "no_event": true, "elapsed_sec": 48.6, "note": ""}
+{"participant": "P3", "task_id": "t060", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q05", "intervals": [[68.823, 80.409]], "no_event": false, "elapsed_sec": 32.5, "note": ""}
+{"participant": "P3", "task_id": "t061", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q01", "intervals": [[18.598, 25.383]], "no_event": false, "elapsed_sec": 45.3, "note": ""}
+{"participant": "P3", "task_id": "t062", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q02", "intervals": [[28.504, 37.5]], "no_event": false, "elapsed_sec": 20.4, "note": ""}
+{"participant": "P3", "task_id": "t063", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q03", "intervals": [[41.597, 48.468]], "no_event": false, "elapsed_sec": 34.2, "note": ""}
+{"participant": "P3", "task_id": "t064", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q07", "intervals": [[84.595, 95.7]], "no_event": false, "elapsed_sec": 41.3, "note": ""}
+{"participant": "P3", "task_id": "t065", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q06", "intervals": [[70.61, 80.031]], "no_event": false, "elapsed_sec": 35.6, "note": ""}
+{"participant": "P3", "task_id": "t066", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q08", "intervals": [[31.501, 37.555]], "no_event": false, "elapsed_sec": 35.2, "note": ""}
+{"participant": "P3", "task_id": "t067", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q03", "intervals": [[36.963, 44.226]], "no_event": false, "elapsed_sec": 27.3, "note": ""}
+{"participant": "P3", "task_id": "t068", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q05", "intervals": [[101.494, 108.434]], "no_event": false, "elapsed_sec": 26.1, "note": ""}
+{"participant": "P3", "task_id": "t069", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q08", "intervals": [[34.638, 37.059]], "no_event": false, "elapsed_sec": 31.3, "note": ""}
+{"participant": "P3", "task_id": "t070", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q02", "intervals": [[26.258, 31.502]], "no_event": false, "elapsed_sec": 30.6, "note": ""}
+{"participant": "P3", "task_id": "t071", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q01", "intervals": [[13.545, 23.168]], "no_event": false, "elapsed_sec": 19.3, "note": ""}
+{"participant": "P3", "task_id": "t072", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q00", "intervals": [[3.208, 9.946]], "no_event": false, "elapsed_sec": 39.8, "note": ""}
+{"participant": "P3", "task_id": "t073", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q07", "intervals": [], "no_event": true, "elapsed_sec": 45.7, "note": ""}
+{"participant": "P3", "task_id": "t074", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q02", "intervals": [], "no_event": true, "elapsed_sec": 27.3, "note": ""}
+{"participant": "P3", "task_id": "t075", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q04", "intervals": [[48.704, 61.854]], "no_event": false, "elapsed_sec": 33.3, "note": ""}
+{"participant": "P3", "task_id": "t076", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q06", "intervals": [], "no_event": true, "elapsed_sec": 47.7, "note": ""}
+{"participant": "P3", "task_id": "t077", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q02", "intervals": [[27.377, 33.192]], "no_event": false, "elapsed_sec": 24.2, "note": ""}
+{"participant": "P3", "task_id": "t078", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q05", "intervals": [], "no_event": true, "elapsed_sec": 16.4, "note": ""}
+{"participant": "P3", "task_id": "t079", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q02", "intervals": [[31.598, 39.197]], "no_event": false, "elapsed_sec": 28.1, "note": ""}
+{"participant": "P3", "task_id": "t080", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q03", "intervals": [[43.445, 58.664]], "no_event": false, "elapsed_sec": 36.5, "note": ""}
+{"participant": "P3", "task_id": "t081", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q04", "intervals": [[61.729, 72.174]], "no_event": false, "elapsed_sec": 14.3, "note": ""}
+{"participant": "P3", "task_id": "t082", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q01", "intervals": [[20.711, 28.089]], "no_event": false, "elapsed_sec": 23.5, "note": ""}
+{"participant": "P3", "task_id": "t083", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q05", "intervals": [[65.078, 75.169]], "no_event": false, "elapsed_sec": 22.0, "note": ""}
+{"participant": "P3", "task_id": "t084", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q07", "intervals": [[93.068, 99.718]], "no_event": false, "elapsed_sec": 23.3, "note": ""}
+{"participant": "P3", "task_id": "t085", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q05", "intervals": [[64.682, 72.256]], "no_event": false, "elapsed_sec": 31.2, "note": ""}
+{"participant": "P3", "task_id": "t086", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q02", "intervals": [[30.057, 35.964]], "no_event": false, "elapsed_sec": 34.3, "note": ""}
+{"participant": "P3", "task_id": "t087", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q03", "intervals": [], "no_event": true, "elapsed_sec": 24.7, "note": ""}
+{"participant": "P3", "task_id": "t088", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q00", "intervals": [[3.073, 12.91]], "no_event": false, "elapsed_sec": 24.9, "note": ""}
+{"participant": "P3", "task_id": "t089", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q04", "intervals": [[50.243, 56.724]], "no_event": false, "elapsed_sec": 28.7, "note": ""}
+{"participant": "P3", "task_id": "t090", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q03", "intervals": [[37.704, 45.528]], "no_event": false, "elapsed_sec": 24.8, "note": ""}
+{"participant": "P4", "task_id": "t001", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q02", "intervals": [[23.098, 29.027]], "no_event": false, "elapsed_sec": 172.3, "note": ""}
+{"participant": "P4", "task_id": "t002", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q08", "intervals": [[91.417, 98.054]], "no_event": false, "elapsed_sec": 57.4, "note": ""}
+{"participant": "P4", "task_id": "t003", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q06", "intervals": [[67.434, 72.213]], "no_event": false, "elapsed_sec": 47.4, "note": ""}
+{"participant": "P4", "task_id": "t004", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q00", "intervals": [[4.369, 13.187], [13.306, 19.185]], "no_event": false, "elapsed_sec": 203.6, "note": ""}
+{"participant": "P4", "task_id": "t005", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q05", "intervals": [[19.463, 24.349], [37.695, 46.036], [66.571, 79.719]], "no_event": false, "elapsed_sec": 156.7, "note": ""}
+{"participant": "P4", "task_id": "t006", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q06", "intervals": [[82.857, 87.98]], "no_event": false, "elapsed_sec": 65.9, "note": ""}
+{"participant": "P4", "task_id": "t007", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q07", "intervals": [[93.252, 102.766]], "no_event": false, "elapsed_sec": 123.1, "note": ""}
+{"participant": "P4", "task_id": "t008", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q01", "intervals": [[13.075, 18.722]], "no_event": false, "elapsed_sec": 51.5, "note": ""}
+{"participant": "P4", "task_id": "t009", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q00", "intervals": [[3.256, 9.971]], "no_event": false, "elapsed_sec": 30.2, "note": ""}
+{"participant": "P4", "task_id": "t010", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q06", "intervals": [[86.841, 95.275]], "no_event": false, "elapsed_sec": 66.5, "note": ""}
+{"participant": "P4", "task_id": "t011", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q05", "intervals": [[69.66, 83.561]], "no_event": false, "elapsed_sec": 45.6, "note": ""}
+{"participant": "P4", "task_id": "t012", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q01", "intervals": [[18.066, 27.645]], "no_event": false, "elapsed_sec": 34.5, "note": ""}
+{"participant": "P4", "task_id": "t013", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q04", "intervals": [[51.108, 59.75]], "no_event": false, "elapsed_sec": 60.3, "note": ""}
+{"participant": "P4", "task_id": "t014", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q08", "intervals": [[17.384, 23.692], [89.601, 97.2], [100.13, 110.362]], "no_event": false, "elapsed_sec": 255.2, "note": ""}
+{"participant": "P4", "task_id": "t015", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q07", "intervals": [[89.551, 97.15]], "no_event": false, "elapsed_sec": 154.5, "note": ""}
+{"participant": "P4", "task_id": "t016", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q05", "intervals": [[67.143, 82.973]], "no_event": false, "elapsed_sec": 78.7, "note": ""}
+{"participant": "P4", "task_id": "t017", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q07", "intervals": [[99.093, 107.904]], "no_event": false, "elapsed_sec": 74.0, "note": ""}
+{"participant": "P4", "task_id": "t018", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q01", "intervals": [[19.364, 26.48]], "no_event": false, "elapsed_sec": 40.6, "note": ""}
+{"participant": "P4", "task_id": "t019", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.845, 40.015]], "no_event": false, "elapsed_sec": 125.7, "note": ""}
+{"participant": "P4", "task_id": "t020", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q04", "intervals": [[60.319, 68.917]], "no_event": false, "elapsed_sec": 1213.8, "note": ""}
+{"participant": "P4", "task_id": "t021", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q05", "intervals": [[72.132, 77.199]], "no_event": false, "elapsed_sec": 20.2, "note": ""}
+{"participant": "P4", "task_id": "t022", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q03", "intervals": [[41.492, 49.749]], "no_event": false, "elapsed_sec": 52.7, "note": ""}
+{"participant": "P4", "task_id": "t023", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q01", "intervals": [[16.901, 26.857]], "no_event": false, "elapsed_sec": 63.5, "note": ""}
+{"participant": "P4", "task_id": "t024", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q00", "intervals": [[3.219, 13.592]], "no_event": false, "elapsed_sec": 32.5, "note": ""}
+{"participant": "P4", "task_id": "t025", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q03", "intervals": [[46.933, 58.083]], "no_event": false, "elapsed_sec": 56.2, "note": ""}
+{"participant": "P4", "task_id": "t026", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q00", "intervals": [[3.846, 12.706]], "no_event": false, "elapsed_sec": 46.0, "note": ""}
+{"participant": "P4", "task_id": "t027", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q05", "intervals": [[69.406, 84.013]], "no_event": false, "elapsed_sec": 41.5, "note": ""}
+{"participant": "P4", "task_id": "t028", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q06", "intervals": [[31.147, 34.942], [71.214, 85.26]], "no_event": false, "elapsed_sec": 86.1, "note": ""}
+{"participant": "P4", "task_id": "t029", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q01", "intervals": [[15.672, 20.847]], "no_event": false, "elapsed_sec": 60.9, "note": ""}
+{"participant": "P4", "task_id": "t030", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q00", "intervals": [[3.006, 12.222], [110.739, 112.76]], "no_event": false, "elapsed_sec": 87.5, "note": ""}
+{"participant": "P4", "task_id": "t031", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q07", "intervals": [[74.517, 83.832]], "no_event": false, "elapsed_sec": 58.8, "note": ""}
+{"participant": "P4", "task_id": "t032", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q05", "intervals": [[53.14, 60.313]], "no_event": false, "elapsed_sec": 73.7, "note": ""}
+{"participant": "P4", "task_id": "t033", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q01", "intervals": [], "no_event": true, "elapsed_sec": 52.2, "note": ""}
+{"participant": "P4", "task_id": "t034", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q02", "intervals": [[27.833, 38.997]], "no_event": false, "elapsed_sec": 35.1, "note": ""}
+{"participant": "P4", "task_id": "t035", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q01", "intervals": [[15.379, 24.454]], "no_event": false, "elapsed_sec": 48.4, "note": ""}
+{"participant": "P4", "task_id": "t036", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q04", "intervals": [[56.616, 62.008]], "no_event": false, "elapsed_sec": 35.9, "note": ""}
+{"participant": "P4", "task_id": "t037", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q06", "intervals": [[98.19, 100.88]], "no_event": false, "elapsed_sec": 222.5, "note": ""}
+{"participant": "P4", "task_id": "t038", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q00", "intervals": [[3.395, 12.83]], "no_event": false, "elapsed_sec": 30.8, "note": ""}
+{"participant": "P4", "task_id": "t039", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q03", "intervals": [[44.444, 52.248]], "no_event": false, "elapsed_sec": 27.4, "note": ""}
+{"participant": "P4", "task_id": "t040", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q01", "intervals": [[21.516, 29.378]], "no_event": false, "elapsed_sec": 47.9, "note": ""}
+{"participant": "P4", "task_id": "t041", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q03", "intervals": [[44.303, 55.084]], "no_event": false, "elapsed_sec": 51.9, "note": ""}
+{"participant": "P4", "task_id": "t042", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q04", "intervals": [[62.146, 69.397]], "no_event": false, "elapsed_sec": 34.6, "note": ""}
+{"participant": "P4", "task_id": "t043", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q03", "intervals": [[33.836, 49.108]], "no_event": false, "elapsed_sec": 49.6, "note": ""}
+{"participant": "P4", "task_id": "t044", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q07", "intervals": [[89.77, 98.069]], "no_event": false, "elapsed_sec": 37.8, "note": ""}
+{"participant": "P4", "task_id": "t045", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q08", "intervals": [[101.409, 109.708]], "no_event": false, "elapsed_sec": 36.9, "note": ""}
+{"participant": "P4", "task_id": "t046", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q01", "intervals": [[20.882, 28.481]], "no_event": false, "elapsed_sec": 45.2, "note": ""}
+{"participant": "P4", "task_id": "t047", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q00", "intervals": [[2.857, 14.397]], "no_event": false, "elapsed_sec": 27.4, "note": ""}
+{"participant": "P4", "task_id": "t048", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q03", "intervals": [[43.764, 48.677]], "no_event": false, "elapsed_sec": 47.9, "note": ""}
+{"participant": "P4", "task_id": "t049", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q01", "intervals": [[20.062, 27.169]], "no_event": false, "elapsed_sec": 33.1, "note": ""}
+{"participant": "P4", "task_id": "t050", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q02", "intervals": [[32.133, 41.62]], "no_event": false, "elapsed_sec": 55.6, "note": ""}
+{"participant": "P4", "task_id": "t051", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q00", "intervals": [[3.23, 16.594]], "no_event": false, "elapsed_sec": 38.4, "note": ""}
+{"participant": "P4", "task_id": "t052", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q07", "intervals": [[91.278, 100.028]], "no_event": false, "elapsed_sec": 54.6, "note": ""}
+{"participant": "P4", "task_id": "t053", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q00", "intervals": [[4.925, 12.384]], "no_event": false, "elapsed_sec": 55.3, "note": ""}
+{"participant": "P4", "task_id": "t054", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q02", "intervals": [[26.107, 32.849], [40.977, 46.285]], "no_event": false, "elapsed_sec": 110.0, "note": ""}
+{"participant": "P4", "task_id": "t055", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.105, 37.886]], "no_event": false, "elapsed_sec": 47.3, "note": ""}
+{"participant": "P4", "task_id": "t056", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q03", "intervals": [[45.827, 47.821]], "no_event": false, "elapsed_sec": 42.6, "note": ""}
+{"participant": "P4", "task_id": "t057", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q05", "intervals": [[65.102, 72.239]], "no_event": false, "elapsed_sec": 53.9, "note": ""}
+{"participant": "P4", "task_id": "t058", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q00", "intervals": [[3.969, 15.544]], "no_event": false, "elapsed_sec": 77.7, "note": ""}
+{"participant": "P4", "task_id": "t059", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q04", "intervals": [[64.55, 66.776]], "no_event": false, "elapsed_sec": 59.6, "note": ""}
+{"participant": "P4", "task_id": "t060", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q05", "intervals": [[71.636, 81.727]], "no_event": false, "elapsed_sec": 47.4, "note": ""}
+{"participant": "P4", "task_id": "t061", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q01", "intervals": [[18.685, 23.405]], "no_event": false, "elapsed_sec": 54.0, "note": ""}
+{"participant": "P4", "task_id": "t062", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q02", "intervals": [[28.614, 38.021]], "no_event": false, "elapsed_sec": 37.7, "note": ""}
+{"participant": "P4", "task_id": "t063", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q03", "intervals": [[41.016, 48.764]], "no_event": false, "elapsed_sec": 41.8, "note": ""}
+{"participant": "P4", "task_id": "t064", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q07", "intervals": [[84.694, 96.217]], "no_event": false, "elapsed_sec": 48.3, "note": ""}
+{"participant": "P4", "task_id": "t065", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q06", "intervals": [[72.442, 81.923]], "no_event": false, "elapsed_sec": 34.9, "note": ""}
+{"participant": "P4", "task_id": "t066", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q08", "intervals": [[32.088, 38.117]], "no_event": false, "elapsed_sec": 41.6, "note": ""}
+{"participant": "P4", "task_id": "t067", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q03", "intervals": [[37.086, 44.552]], "no_event": false, "elapsed_sec": 64.8, "note": ""}
+{"participant": "P4", "task_id": "t068", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q05", "intervals": [[14.059, 19.392], [37.232, 43.583], [62.78, 69.567], [72.428, 84.353], [101.661, 107.769]], "no_event": false, "elapsed_sec": 201.1, "note": ""}
+{"participant": "P4", "task_id": "t069", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q08", "intervals": [[33.838, 37.474]], "no_event": false, "elapsed_sec": 50.9, "note": ""}
+{"participant": "P4", "task_id": "t070", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q02", "intervals": [[25.77, 31.683]], "no_event": false, "elapsed_sec": 37.6, "note": ""}
+{"participant": "P4", "task_id": "t071", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q01", "intervals": [[13.28, 22.992]], "no_event": false, "elapsed_sec": 47.3, "note": ""}
+{"participant": "P4", "task_id": "t072", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q00", "intervals": [[3.135, 10.068]], "no_event": false, "elapsed_sec": 29.2, "note": ""}
+{"participant": "P4", "task_id": "t073", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q07", "intervals": [[87.985, 95.643]], "no_event": false, "elapsed_sec": 67.2, "note": ""}
+{"participant": "P4", "task_id": "t074", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q02", "intervals": [[28.224, 34.893], [44.1, 52.49], [93.234, 95.514]], "no_event": false, "elapsed_sec": 139.0, "note": ""}
+{"participant": "P4", "task_id": "t075", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q04", "intervals": [[48.015, 61.052]], "no_event": false, "elapsed_sec": 48.9, "note": ""}
+{"participant": "P4", "task_id": "t076", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q06", "intervals": [], "no_event": true, "elapsed_sec": 68.5, "note": ""}
+{"participant": "P4", "task_id": "t077", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q02", "intervals": [[26.434, 33.278]], "no_event": false, "elapsed_sec": 45.0, "note": ""}
+{"participant": "P4", "task_id": "t078", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q05", "intervals": [[58.012, 65.753]], "no_event": false, "elapsed_sec": 51.5, "note": ""}
+{"participant": "P4", "task_id": "t079", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q02", "intervals": [[32.161, 39.79]], "no_event": false, "elapsed_sec": 33.6, "note": ""}
+{"participant": "P4", "task_id": "t080", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q03", "intervals": [[42.914, 58.567]], "no_event": false, "elapsed_sec": 64.5, "note": ""}
+{"participant": "P4", "task_id": "t081", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q04", "intervals": [[61.659, 72.412]], "no_event": false, "elapsed_sec": 40.3, "note": ""}
+{"participant": "P4", "task_id": "t082", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q01", "intervals": [[20.073, 28.718]], "no_event": false, "elapsed_sec": 293.8, "note": ""}
+{"participant": "P4", "task_id": "t083", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q05", "intervals": [[64.889, 76.168], [94.551, 100.662]], "no_event": false, "elapsed_sec": 94.1, "note": ""}
+{"participant": "P4", "task_id": "t084", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q07", "intervals": [[94.154, 100.662]], "no_event": false, "elapsed_sec": 35.2, "note": ""}
+{"participant": "P4", "task_id": "t085", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q05", "intervals": [[65.384, 72.538]], "no_event": false, "elapsed_sec": 62.4, "note": ""}
+{"participant": "P4", "task_id": "t086", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q02", "intervals": [[29.147, 35.94]], "no_event": false, "elapsed_sec": 36.0, "note": ""}
+{"participant": "P4", "task_id": "t087", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q03", "intervals": [[47.381, 48.139]], "no_event": false, "elapsed_sec": 75.0, "note": ""}
+{"participant": "P4", "task_id": "t088", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q00", "intervals": [[3.103, 12.969]], "no_event": false, "elapsed_sec": 39.3, "note": ""}
+{"participant": "P4", "task_id": "t089", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q04", "intervals": [[50.125, 57.683]], "no_event": false, "elapsed_sec": 36.0, "note": ""}
+{"participant": "P4", "task_id": "t090", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q03", "intervals": [[37.819, 47.048]], "no_event": false, "elapsed_sec": 40.3, "note": ""}
+{"participant": "P5", "task_id": "t001", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q02", "intervals": [[23.13, 28.927]], "no_event": false, "elapsed_sec": 143.1, "note": ""}
+{"participant": "P5", "task_id": "t002", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q08", "intervals": [[91.247, 98.256]], "no_event": false, "elapsed_sec": 120.7, "note": ""}
+{"participant": "P5", "task_id": "t003", "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q06", "intervals": [[66.667, 73.749]], "no_event": false, "elapsed_sec": 94.8, "note": ""}
+{"participant": "P5", "task_id": "t004", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q00", "intervals": [[4.406, 13.172]], "no_event": false, "elapsed_sec": 51.4, "note": ""}
+{"participant": "P5", "task_id": "t005", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q05", "intervals": [[65.772, 79.839]], "no_event": false, "elapsed_sec": 96.9, "note": ""}
+{"participant": "P5", "task_id": "t006", "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q06", "intervals": [[83.007, 87.526]], "no_event": false, "elapsed_sec": 32.1, "note": ""}
+{"participant": "P5", "task_id": "t007", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q07", "intervals": [[94.65, 103.006]], "no_event": false, "elapsed_sec": 62.3, "note": ""}
+{"participant": "P5", "task_id": "t008", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q01", "intervals": [[13.223, 19.061]], "no_event": false, "elapsed_sec": 47.6, "note": ""}
+{"participant": "P5", "task_id": "t009", "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q00", "intervals": [[4.103, 9.536]], "no_event": false, "elapsed_sec": 35.0, "note": ""}
+{"participant": "P5", "task_id": "t010", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q06", "intervals": [[86.503, 95.271]], "no_event": false, "elapsed_sec": 42.2, "note": ""}
+{"participant": "P5", "task_id": "t011", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q05", "intervals": [[66.947, 83.227]], "no_event": false, "elapsed_sec": 47.5, "note": ""}
+{"participant": "P5", "task_id": "t012", "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q01", "intervals": [[18.403, 27.012]], "no_event": false, "elapsed_sec": 64.9, "note": ""}
+{"participant": "P5", "task_id": "t013", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q04", "intervals": [[51.037, 62.696]], "no_event": false, "elapsed_sec": 40.0, "note": ""}
+{"participant": "P5", "task_id": "t014", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q08", "intervals": [[89.526, 97.18]], "no_event": false, "elapsed_sec": 93.1, "note": ""}
+{"participant": "P5", "task_id": "t015", "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q07", "intervals": [], "no_event": true, "elapsed_sec": 43.1, "note": ""}
+{"participant": "P5", "task_id": "t016", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q05", "intervals": [[66.987, 82.978]], "no_event": false, "elapsed_sec": 51.4, "note": ""}
+{"participant": "P5", "task_id": "t017", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q07", "intervals": [[98.571, 107.919]], "no_event": false, "elapsed_sec": 41.1, "note": ""}
+{"participant": "P5", "task_id": "t018", "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q01", "intervals": [[19.309, 26.558]], "no_event": false, "elapsed_sec": 32.7, "note": ""}
+{"participant": "P5", "task_id": "t019", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.872, 44.492]], "no_event": false, "elapsed_sec": 41.4, "note": ""}
+{"participant": "P5", "task_id": "t020", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q04", "intervals": [[57.556, 69.12]], "no_event": false, "elapsed_sec": 71.4, "note": ""}
+{"participant": "P5", "task_id": "t021", "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q05", "intervals": [[71.454, 76.973]], "no_event": false, "elapsed_sec": 26.1, "note": ""}
+{"participant": "P5", "task_id": "t022", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q03", "intervals": [[41.182, 49.362]], "no_event": false, "elapsed_sec": 32.0, "note": ""}
+{"participant": "P5", "task_id": "t023", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q01", "intervals": [[16.476, 27.219]], "no_event": false, "elapsed_sec": 43.1, "note": ""}
+{"participant": "P5", "task_id": "t024", "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q00", "intervals": [[2.931, 13.603]], "no_event": false, "elapsed_sec": 31.6, "note": ""}
+{"participant": "P5", "task_id": "t025", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q03", "intervals": [[46.598, 58.253]], "no_event": false, "elapsed_sec": 42.2, "note": ""}
+{"participant": "P5", "task_id": "t026", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q00", "intervals": [], "no_event": true, "elapsed_sec": 25.6, "note": ""}
+{"participant": "P5", "task_id": "t027", "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q05", "intervals": [[69.633, 84.461]], "no_event": false, "elapsed_sec": 34.1, "note": ""}
+{"participant": "P5", "task_id": "t028", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q06", "intervals": [], "no_event": true, "elapsed_sec": 30.8, "note": ""}
+{"participant": "P5", "task_id": "t029", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q01", "intervals": [[15.765, 20.824]], "no_event": false, "elapsed_sec": 88.9, "note": ""}
+{"participant": "P5", "task_id": "t030", "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q00", "intervals": [[3.392, 12.969]], "no_event": false, "elapsed_sec": 32.2, "note": ""}
+{"participant": "P5", "task_id": "t031", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q07", "intervals": [[74.387, 84.298]], "no_event": false, "elapsed_sec": 39.0, "note": ""}
+{"participant": "P5", "task_id": "t032", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q05", "intervals": [[53.166, 61.512]], "no_event": false, "elapsed_sec": 78.1, "note": ""}
+{"participant": "P5", "task_id": "t033", "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q01", "intervals": [], "no_event": true, "elapsed_sec": 40.6, "note": ""}
+{"participant": "P5", "task_id": "t034", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q02", "intervals": [[27.723, 38.858]], "no_event": false, "elapsed_sec": 42.4, "note": ""}
+{"participant": "P5", "task_id": "t035", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q01", "intervals": [[15.354, 24.545]], "no_event": false, "elapsed_sec": 25.1, "note": ""}
+{"participant": "P5", "task_id": "t036", "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q04", "intervals": [[57.08, 62.079]], "no_event": false, "elapsed_sec": 32.3, "note": ""}
+{"participant": "P5", "task_id": "t037", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q06", "intervals": [[88.19, 98.569]], "no_event": false, "elapsed_sec": 48.9, "note": ""}
+{"participant": "P5", "task_id": "t038", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q00", "intervals": [[3.411, 9.518]], "no_event": false, "elapsed_sec": 21.5, "note": ""}
+{"participant": "P5", "task_id": "t039", "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q03", "intervals": [[43.953, 51.988]], "no_event": false, "elapsed_sec": 42.0, "note": ""}
+{"participant": "P5", "task_id": "t040", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q01", "intervals": [[20.987, 29.597]], "no_event": false, "elapsed_sec": 15.6, "note": ""}
+{"participant": "P5", "task_id": "t041", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q03", "intervals": [[47.553, 54.58]], "no_event": false, "elapsed_sec": 40.6, "note": ""}
+{"participant": "P5", "task_id": "t042", "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q04", "intervals": [[61.943, 69.289]], "no_event": false, "elapsed_sec": 34.6, "note": ""}
+{"participant": "P5", "task_id": "t043", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q03", "intervals": [[33.781, 49.324]], "no_event": false, "elapsed_sec": 26.5, "note": ""}
+{"participant": "P5", "task_id": "t044", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q07", "intervals": [[89.673, 97.869]], "no_event": false, "elapsed_sec": 41.5, "note": ""}
+{"participant": "P5", "task_id": "t045", "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q08", "intervals": [[101.179, 109.361]], "no_event": false, "elapsed_sec": 27.3, "note": ""}
+{"participant": "P5", "task_id": "t046", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q01", "intervals": [[17.691, 28.699]], "no_event": false, "elapsed_sec": 23.3, "note": ""}
+{"participant": "P5", "task_id": "t047", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q00", "intervals": [[3.329, 14.24]], "no_event": false, "elapsed_sec": 28.1, "note": ""}
+{"participant": "P5", "task_id": "t048", "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q03", "intervals": [[46.869, 48.479]], "no_event": false, "elapsed_sec": 45.2, "note": ""}
+{"participant": "P5", "task_id": "t049", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q01", "intervals": [[20.045, 27.039]], "no_event": false, "elapsed_sec": 35.9, "note": ""}
+{"participant": "P5", "task_id": "t050", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q02", "intervals": [[32.605, 42.014]], "no_event": false, "elapsed_sec": 23.9, "note": ""}
+{"participant": "P5", "task_id": "t051", "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q00", "intervals": [[3.49, 12.64]], "no_event": false, "elapsed_sec": 23.0, "note": ""}
+{"participant": "P5", "task_id": "t052", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q07", "intervals": [[90.989, 99.991]], "no_event": false, "elapsed_sec": 38.0, "note": ""}
+{"participant": "P5", "task_id": "t053", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q00", "intervals": [[4.862, 11.909]], "no_event": false, "elapsed_sec": 26.8, "note": ""}
+{"participant": "P5", "task_id": "t054", "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q02", "intervals": [[41.634, 46.582]], "no_event": false, "elapsed_sec": 25.8, "note": ""}
+{"participant": "P5", "task_id": "t055", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q02", "intervals": [[29.41, 38.003]], "no_event": false, "elapsed_sec": 17.7, "note": ""}
+{"participant": "P5", "task_id": "t056", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q03", "intervals": [[45.368, 49.001]], "no_event": false, "elapsed_sec": 26.1, "note": ""}
+{"participant": "P5", "task_id": "t057", "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q05", "intervals": [[65.251, 72.266]], "no_event": false, "elapsed_sec": 25.6, "note": ""}
+{"participant": "P5", "task_id": "t058", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q00", "intervals": [[3.498, 14.177]], "no_event": false, "elapsed_sec": 35.4, "note": ""}
+{"participant": "P5", "task_id": "t059", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q04", "intervals": [], "no_event": true, "elapsed_sec": 51.9, "note": ""}
+{"participant": "P5", "task_id": "t060", "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q05", "intervals": [[68.713, 81.312]], "no_event": false, "elapsed_sec": 25.5, "note": ""}
+{"participant": "P5", "task_id": "t061", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q01", "intervals": [[20.313, 25.064]], "no_event": false, "elapsed_sec": 23.4, "note": ""}
+{"participant": "P5", "task_id": "t062", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q02", "intervals": [[28.917, 36.811]], "no_event": false, "elapsed_sec": 35.5, "note": ""}
+{"participant": "P5", "task_id": "t063", "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q03", "intervals": [[41.121, 49.163]], "no_event": false, "elapsed_sec": 16.1, "note": ""}
+{"participant": "P5", "task_id": "t064", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q07", "intervals": [[84.726, 93.642]], "no_event": false, "elapsed_sec": 39.6, "note": ""}
+{"participant": "P5", "task_id": "t065", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q06", "intervals": [[72.365, 81.589]], "no_event": false, "elapsed_sec": 25.3, "note": ""}
+{"participant": "P5", "task_id": "t066", "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q08", "intervals": [[32.246, 37.953]], "no_event": false, "elapsed_sec": 30.8, "note": ""}
+{"participant": "P5", "task_id": "t067", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q03", "intervals": [[37.248, 44.123]], "no_event": false, "elapsed_sec": 20.3, "note": ""}
+{"participant": "P5", "task_id": "t068", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q05", "intervals": [], "no_event": true, "elapsed_sec": 101.3, "note": ""}
+{"participant": "P5", "task_id": "t069", "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q08", "intervals": [[100.845, 107.572]], "no_event": false, "elapsed_sec": 12.8, "note": ""}
+{"participant": "P5", "task_id": "t070", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q02", "intervals": [[26.005, 31.686]], "no_event": false, "elapsed_sec": 61.6, "note": ""}
+{"participant": "P5", "task_id": "t071", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q01", "intervals": [[13.445, 22.466]], "no_event": false, "elapsed_sec": 29.4, "note": ""}
+{"participant": "P5", "task_id": "t072", "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q00", "intervals": [[3.184, 10.324]], "no_event": false, "elapsed_sec": 22.2, "note": ""}
+{"participant": "P5", "task_id": "t073", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q07", "intervals": [[89.079, 95.373]], "no_event": false, "elapsed_sec": 77.3, "note": ""}
+{"participant": "P5", "task_id": "t074", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q02", "intervals": [], "no_event": true, "elapsed_sec": 36.2, "note": ""}
+{"participant": "P5", "task_id": "t075", "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q04", "intervals": [[48.745, 61.059]], "no_event": false, "elapsed_sec": 30.7, "note": ""}
+{"participant": "P5", "task_id": "t076", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q06", "intervals": [], "no_event": true, "elapsed_sec": 51.7, "note": ""}
+{"participant": "P5", "task_id": "t077", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q02", "intervals": [[26.676, 32.753]], "no_event": false, "elapsed_sec": 14.1, "note": ""}
+{"participant": "P5", "task_id": "t078", "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q05", "intervals": [], "no_event": true, "elapsed_sec": 21.2, "note": ""}
+{"participant": "P5", "task_id": "t079", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q02", "intervals": [[31.883, 39.715]], "no_event": false, "elapsed_sec": 24.0, "note": ""}
+{"participant": "P5", "task_id": "t080", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q03", "intervals": [[43.2, 57.825]], "no_event": false, "elapsed_sec": 36.1, "note": ""}
+{"participant": "P5", "task_id": "t081", "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q04", "intervals": [[61.847, 71.676]], "no_event": false, "elapsed_sec": 23.3, "note": ""}
+{"participant": "P5", "task_id": "t082", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q01", "intervals": [[20.73, 27.903]], "no_event": false, "elapsed_sec": 17.2, "note": ""}
+{"participant": "P5", "task_id": "t083", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q05", "intervals": [[64.854, 75.579]], "no_event": false, "elapsed_sec": 23.6, "note": ""}
+{"participant": "P5", "task_id": "t084", "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q07", "intervals": [[94.13, 100.19]], "no_event": false, "elapsed_sec": 42.7, "note": ""}
+{"participant": "P5", "task_id": "t085", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q05", "intervals": [[65.899, 72.038]], "no_event": false, "elapsed_sec": 21.6, "note": ""}
+{"participant": "P5", "task_id": "t086", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q02", "intervals": [[29.432, 35.669]], "no_event": false, "elapsed_sec": 21.1, "note": ""}
+{"participant": "P5", "task_id": "t087", "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q03", "intervals": [[39.216, 44.744]], "no_event": false, "elapsed_sec": 38.4, "note": ""}
+{"participant": "P5", "task_id": "t088", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q00", "intervals": [[3.241, 13.151]], "no_event": false, "elapsed_sec": 23.2, "note": ""}
+{"participant": "P5", "task_id": "t089", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q04", "intervals": [[50.667, 57.695]], "no_event": false, "elapsed_sec": 17.4, "note": ""}
+{"participant": "P5", "task_id": "t090", "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q03", "intervals": [[37.911, 47.452]], "no_event": false, "elapsed_sec": 20.8, "note": ""}

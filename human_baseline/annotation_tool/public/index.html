@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TimeDuet Human Evaluation</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">TimeDuet <span>Human Evaluation</span></div>
+  <div class="status" id="status"></div>
+</header>
+
+<section id="intro" class="intro">
+  <h1>오디오·비주얼 시간 구간 찾기</h1>
+  <p class="lead">영상을 보고 들으면서, 주어진 이벤트가 <b>소리로 들리거나, 화면에 보이거나, 둘 다인</b> 모든 시간 구간을 타임라인에 표시해 주세요.</p>
+  <p class="en">Localize every time interval where the given event is present in the audio stream, the visual stream, or both.</p>
+  <ul class="rules">
+    <li>총 90문항(영상 30개 × 문항 3개)입니다. 같은 영상이 연달아 세 번 나오고, 매번 찾는 이벤트가 다릅니다.</li>
+    <li><b>소리를 꼭 켜 주세요.</b> 이어폰이나 헤드폰을 권장합니다. PC 크롬·사파리에서 진행해 주세요.</li>
+    <li>한 문항에 구간을 <b>여러 개</b> 그릴 수 있습니다. 겹치거나 맞닿은 구간은 저장할 때 하나로 합쳐집니다.</li>
+    <li>소리만 들리는 부분, 화면에만 보이는 부분도 모두 포함해 주세요.</li>
+    <li>이벤트 이름은 영어 원문이 기준이고, 괄호 안 한국어는 이해를 돕기 위한 번역입니다.</li>
+    <li>영상을 몇 번이든 다시 보셔도 됩니다. 저장하면 서버에 바로 기록되고, 같은 이름으로 다시 들어오면 이어서 할 수 있습니다. <b>이름은 실명으로 입력해 주세요</b>(익명·별칭 불가).</li>
+  </ul>
+  <div class="howto">
+    <div><b>타임라인 조작</b></div>
+    <div>빈 곳을 <b>드래그</b> → 새 구간 · 구간 <b>양 끝</b> 드래그 → 길이 조절 · 구간 <b>가운데</b> 드래그 → 이동</div>
+    <div>위쪽 눈금 줄 클릭·드래그 → 재생 위치 이동 · 구간 선택 후 <kbd>Delete</kbd> → 삭제</div>
+    <div><kbd>Space</kbd> 재생/정지 · <kbd>←</kbd><kbd>→</kbd> 1초 이동(<kbd>Shift</kbd> 0.1초) · <kbd>I</kbd> 현재 위치를 시작점 · <kbd>O</kbd> 현재 위치를 끝점 · <kbd>Enter</kbd> 저장 후 다음</div>
+  </div>
+  <form id="loginForm" class="login">
+    <label>이름 (실명, 기프티콘 발송 확인용)
+      <input id="nameInput" maxlength="40" required autocomplete="off" placeholder="예: 홍길동">
+    </label>
+    <label>접속 코드
+      <input id="keyInput" maxlength="80" required autocomplete="off">
+    </label>
+    <button type="submit">시작하기</button>
+    <div id="loginErr" class="err"></div>
+  </form>
+</section>
+
+<main id="app" class="app hidden">
+  <section class="work">
+    <div class="qbar">
+      <div class="qmeta"><span id="qnum"></span><span id="qvid"></span></div>
+      <div class="query">찾을 이벤트: <b id="qtext"></b> <span id="qko" class="qko"></span></div>
+    </div>
+    <div class="videoWrap"><video id="video" preload="auto" playsinline controls controlslist="nodownload noplaybackrate" disablepictureinpicture></video>
+      <div id="vload" class="vload">영상 불러오는 중…</div></div>
+    <div class="tools">
+      <button id="playBtn" title="Space">▶ 재생</button>
+      <span class="time" id="timeLabel">0.0 / 0.0 s</span>
+      <span class="spacer"></span>
+      <label class="zoom">확대 <input id="zoom" type="range" min="1" max="6" step="0.5" value="1"></label>
+    </div>
+    <div class="tlScroll" id="tlScroll">
+      <div class="tl" id="tl">
+        <div class="ruler" id="ruler"></div>
+        <div class="track" id="track"></div>
+        <div class="playhead" id="playhead"></div>
+        <div class="pending hidden" id="pending"></div>
+      </div>
+    </div>
+    <div class="segs">
+      <div class="segsHead">표시한 구간 <span id="segCount"></span><span class="hint">빈 곳을 드래그해서 구간을 추가하세요</span></div>
+      <div id="segList"></div>
+    </div>
+    <div class="actions">
+      <label class="noev"><input type="checkbox" id="noEvent"> 이벤트를 찾지 못했습니다 (구간 없음으로 저장)</label>
+      <input id="note" class="note" maxlength="500" placeholder="메모 (선택)">
+      <button id="prevBtn" class="ghost">← 이전</button>
+      <button id="saveBtn" class="primary">저장 후 다음 →</button>
+    </div>
+    <div id="saveMsg" class="saveMsg"></div>
+  </section>
+  <aside class="side">
+    <div class="who">평가자: <b id="whoName"></b> <button id="logout" class="link">변경</button></div>
+    <div class="prog"><div class="bar"><div id="progBar"></div></div><span id="progTxt"></span></div>
+    <ol id="taskList" class="taskList"></ol>
+  </aside>
+</main>
+<div id="done" class="done hidden">
+  <h2>모든 문항을 저장했습니다. 감사합니다!</h2>
+  <p>왼쪽 목록에서 문항을 눌러 수정할 수도 있습니다.</p>
+  <button id="doneClose">닫기</button>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

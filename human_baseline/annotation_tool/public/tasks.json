@@ -1,0 +1,815 @@
+{
+ "seed": 20261203,
+ "tasks": [
+  {
+   "task_id": "t001",
+   "video_index": 1,
+   "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000064_mixed_temporal_shift_n09_dur101.mp4",
+   "query": "playing drum kit",
+   "duration": 101.211,
+   "query_ko": "드럼 세트 연주"
+  },
+  {
+   "task_id": "t002",
+   "video_index": 1,
+   "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q08",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000064_mixed_temporal_shift_n09_dur101.mp4",
+   "query": "helicopter",
+   "duration": 101.211,
+   "query_ko": "헬리콥터"
+  },
+  {
+   "task_id": "t003",
+   "video_index": 1,
+   "query_id": "test_s000064_mixed_temporal_shift_n09_dur101_q06",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000064_mixed_temporal_shift_n09_dur101.mp4",
+   "query": "wind noise",
+   "duration": 101.211,
+   "query_ko": "바람 소리"
+  },
+  {
+   "task_id": "t004",
+   "video_index": 2,
+   "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000022_mixed_temporal_shift_n07_dur091.mp4",
+   "query": "male speech, man speaking",
+   "duration": 90.845,
+   "query_ko": "남성의 말소리"
+  },
+  {
+   "task_id": "t005",
+   "video_index": 2,
+   "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000022_mixed_temporal_shift_n07_dur091.mp4",
+   "query": "playing acoustic guitar",
+   "duration": 90.845,
+   "query_ko": "통기타(어쿠스틱 기타) 연주"
+  },
+  {
+   "task_id": "t006",
+   "video_index": 2,
+   "query_id": "test_s000022_mixed_temporal_shift_n07_dur091_q06",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000022_mixed_temporal_shift_n07_dur091.mp4",
+   "query": "playing accordion",
+   "duration": 90.845,
+   "query_ko": "아코디언 연주"
+  },
+  {
+   "task_id": "t007",
+   "video_index": 3,
+   "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000089_mixed_temporal_shift_n09_dur116.mp4",
+   "query": "singing choir",
+   "duration": 116.4,
+   "query_ko": "합창단 노래"
+  },
+  {
+   "task_id": "t008",
+   "video_index": 3,
+   "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000089_mixed_temporal_shift_n09_dur116.mp4",
+   "query": "playing french horn",
+   "duration": 116.4,
+   "query_ko": "호른 연주"
+  },
+  {
+   "task_id": "t009",
+   "video_index": 3,
+   "query_id": "test_s000089_mixed_temporal_shift_n09_dur116_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000089_mixed_temporal_shift_n09_dur116.mp4",
+   "query": "engine accelerating, revving, vroom",
+   "duration": 116.4,
+   "query_ko": "엔진 가속·공회전(부릉부릉)"
+  },
+  {
+   "task_id": "t010",
+   "video_index": 4,
+   "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q06",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000158_mixed_temporal_shift_n09_dur119.mp4",
+   "query": "car passing by",
+   "duration": 119.102,
+   "query_ko": "자동차가 지나감"
+  },
+  {
+   "task_id": "t011",
+   "video_index": 4,
+   "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000158_mixed_temporal_shift_n09_dur119.mp4",
+   "query": "dog growling",
+   "duration": 119.102,
+   "query_ko": "개가 으르렁거림"
+  },
+  {
+   "task_id": "t012",
+   "video_index": 4,
+   "query_id": "test_s000158_mixed_temporal_shift_n09_dur119_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000158_mixed_temporal_shift_n09_dur119.mp4",
+   "query": "playing bagpipes",
+   "duration": 119.102,
+   "query_ko": "백파이프 연주"
+  },
+  {
+   "task_id": "t013",
+   "video_index": 5,
+   "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000138_mixed_temporal_shift_n09_dur114.mp4",
+   "query": "people whistling",
+   "duration": 113.616,
+   "query_ko": "사람이 휘파람을 붊"
+  },
+  {
+   "task_id": "t014",
+   "video_index": 5,
+   "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q08",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000138_mixed_temporal_shift_n09_dur114.mp4",
+   "query": "playing snare drum",
+   "duration": 113.616,
+   "query_ko": "스네어 드럼 연주"
+  },
+  {
+   "task_id": "t015",
+   "video_index": 5,
+   "query_id": "test_s000138_mixed_temporal_shift_n09_dur114_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000138_mixed_temporal_shift_n09_dur114.mp4",
+   "query": "playing cymbal",
+   "duration": 113.616,
+   "query_ko": "심벌즈 연주"
+  },
+  {
+   "task_id": "t016",
+   "video_index": 6,
+   "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000043_mixed_temporal_shift_n08_dur111.mp4",
+   "query": "playing drum kit",
+   "duration": 110.748,
+   "query_ko": "드럼 세트 연주"
+  },
+  {
+   "task_id": "t017",
+   "video_index": 6,
+   "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000043_mixed_temporal_shift_n08_dur111.mp4",
+   "query": "male singing",
+   "duration": 110.748,
+   "query_ko": "남성의 노래"
+  },
+  {
+   "task_id": "t018",
+   "video_index": 6,
+   "query_id": "test_s000043_mixed_temporal_shift_n08_dur111_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000043_mixed_temporal_shift_n08_dur111.mp4",
+   "query": "playing mandolin",
+   "duration": 110.748,
+   "query_ko": "만돌린 연주"
+  },
+  {
+   "task_id": "t019",
+   "video_index": 7,
+   "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000278_mixed_temporal_shift_n06_dur080.mp4",
+   "query": "cat purring",
+   "duration": 79.954,
+   "query_ko": "고양이가 가르랑거림"
+  },
+  {
+   "task_id": "t020",
+   "video_index": 7,
+   "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000278_mixed_temporal_shift_n06_dur080.mp4",
+   "query": "magpie calling",
+   "duration": 79.954,
+   "query_ko": "까치 울음소리"
+  },
+  {
+   "task_id": "t021",
+   "video_index": 7,
+   "query_id": "test_s000278_mixed_temporal_shift_n06_dur080_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000278_mixed_temporal_shift_n06_dur080.mp4",
+   "query": "cricket chirping",
+   "duration": 79.954,
+   "query_ko": "귀뚜라미 울음소리"
+  },
+  {
+   "task_id": "t022",
+   "video_index": 8,
+   "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000186_mixed_temporal_shift_n05_dur068.mp4",
+   "query": "playing ukulele",
+   "duration": 68.184,
+   "query_ko": "우쿨렐레 연주"
+  },
+  {
+   "task_id": "t023",
+   "video_index": 8,
+   "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000186_mixed_temporal_shift_n05_dur068.mp4",
+   "query": "playing bongo",
+   "duration": 68.184,
+   "query_ko": "봉고 연주"
+  },
+  {
+   "task_id": "t024",
+   "video_index": 8,
+   "query_id": "test_s000186_mixed_temporal_shift_n05_dur068_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000186_mixed_temporal_shift_n05_dur068.mp4",
+   "query": "playing erhu",
+   "duration": 68.184,
+   "query_ko": "얼후(중국 현악기) 연주"
+  },
+  {
+   "task_id": "t025",
+   "video_index": 9,
+   "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000066_mixed_temporal_shift_n07_dur099.mp4",
+   "query": "playing electric guitar",
+   "duration": 98.867,
+   "query_ko": "일렉트릭 기타 연주"
+  },
+  {
+   "task_id": "t026",
+   "video_index": 9,
+   "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000066_mixed_temporal_shift_n07_dur099.mp4",
+   "query": "railroad car, train wagon",
+   "duration": 98.867,
+   "query_ko": "기차 객차·화물칸"
+  },
+  {
+   "task_id": "t027",
+   "video_index": 9,
+   "query_id": "test_s000066_mixed_temporal_shift_n07_dur099_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000066_mixed_temporal_shift_n07_dur099.mp4",
+   "query": "playing cello",
+   "duration": 98.867,
+   "query_ko": "첼로 연주"
+  },
+  {
+   "task_id": "t028",
+   "video_index": 10,
+   "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q06",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000047_mixed_temporal_shift_n09_dur113.mp4",
+   "query": "playing cymbal",
+   "duration": 112.727,
+   "query_ko": "심벌즈 연주"
+  },
+  {
+   "task_id": "t029",
+   "video_index": 10,
+   "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000047_mixed_temporal_shift_n09_dur113.mp4",
+   "query": "playing bassoon",
+   "duration": 112.727,
+   "query_ko": "바순 연주"
+  },
+  {
+   "task_id": "t030",
+   "video_index": 10,
+   "query_id": "test_s000047_mixed_temporal_shift_n09_dur113_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000047_mixed_temporal_shift_n09_dur113.mp4",
+   "query": "male speech, man speaking",
+   "duration": 112.727,
+   "query_ko": "남성의 말소리"
+  },
+  {
+   "task_id": "t031",
+   "video_index": 11,
+   "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000274_mixed_temporal_shift_n09_dur107.mp4",
+   "query": "printer printing",
+   "duration": 106.552,
+   "query_ko": "프린터 인쇄"
+  },
+  {
+   "task_id": "t032",
+   "video_index": 11,
+   "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000274_mixed_temporal_shift_n09_dur107.mp4",
+   "query": "people booing",
+   "duration": 106.552,
+   "query_ko": "사람들의 야유"
+  },
+  {
+   "task_id": "t033",
+   "video_index": 11,
+   "query_id": "test_s000274_mixed_temporal_shift_n09_dur107_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000274_mixed_temporal_shift_n09_dur107.mp4",
+   "query": "heart sounds, heartbeat",
+   "duration": 106.552,
+   "query_ko": "심장 소리, 심장 박동"
+  },
+  {
+   "task_id": "t034",
+   "video_index": 12,
+   "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000217_mixed_temporal_shift_n07_dur087.mp4",
+   "query": "playing harpsichord",
+   "duration": 86.875,
+   "query_ko": "하프시코드 연주"
+  },
+  {
+   "task_id": "t035",
+   "video_index": 12,
+   "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000217_mixed_temporal_shift_n07_dur087.mp4",
+   "query": "heart sounds, heartbeat",
+   "duration": 86.875,
+   "query_ko": "심장 소리, 심장 박동"
+  },
+  {
+   "task_id": "t036",
+   "video_index": 12,
+   "query_id": "test_s000217_mixed_temporal_shift_n07_dur087_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000217_mixed_temporal_shift_n07_dur087.mp4",
+   "query": "barn swallow calling",
+   "duration": 86.875,
+   "query_ko": "제비 울음소리"
+  },
+  {
+   "task_id": "t037",
+   "video_index": 13,
+   "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q06",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000225_mixed_temporal_shift_n07_dur101.mp4",
+   "query": "playing zither",
+   "duration": 100.854,
+   "query_ko": "치터(현악기) 연주"
+  },
+  {
+   "task_id": "t038",
+   "video_index": 13,
+   "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000225_mixed_temporal_shift_n07_dur101.mp4",
+   "query": "ocean burbling",
+   "duration": 100.854,
+   "query_ko": "바닷물이 출렁이는 소리"
+  },
+  {
+   "task_id": "t039",
+   "video_index": 13,
+   "query_id": "test_s000225_mixed_temporal_shift_n07_dur101_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000225_mixed_temporal_shift_n07_dur101.mp4",
+   "query": "wind chime",
+   "duration": 100.854,
+   "query_ko": "풍경(윈드차임) 소리"
+  },
+  {
+   "task_id": "t040",
+   "video_index": 14,
+   "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000077_mixed_temporal_shift_n08_dur108.mp4",
+   "query": "cat purring",
+   "duration": 107.711,
+   "query_ko": "고양이가 가르랑거림"
+  },
+  {
+   "task_id": "t041",
+   "video_index": 14,
+   "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000077_mixed_temporal_shift_n08_dur108.mp4",
+   "query": "playing double bass",
+   "duration": 107.711,
+   "query_ko": "더블베이스(콘트라베이스) 연주"
+  },
+  {
+   "task_id": "t042",
+   "video_index": 14,
+   "query_id": "test_s000077_mixed_temporal_shift_n08_dur108_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000077_mixed_temporal_shift_n08_dur108.mp4",
+   "query": "motorboat, speedboat acceleration",
+   "duration": 107.711,
+   "query_ko": "모터보트·스피드보트 가속"
+  },
+  {
+   "task_id": "t043",
+   "video_index": 15,
+   "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000216_mixed_temporal_shift_n09_dur112.mp4",
+   "query": "civil defense siren",
+   "duration": 112.357,
+   "query_ko": "민방위·공습 경보 사이렌"
+  },
+  {
+   "task_id": "t044",
+   "video_index": 15,
+   "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000216_mixed_temporal_shift_n09_dur112.mp4",
+   "query": "playing lacrosse",
+   "duration": 112.357,
+   "query_ko": "라크로스 경기"
+  },
+  {
+   "task_id": "t045",
+   "video_index": 15,
+   "query_id": "test_s000216_mixed_temporal_shift_n09_dur112_q08",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000216_mixed_temporal_shift_n09_dur112.mp4",
+   "query": "magpie calling",
+   "duration": 112.357,
+   "query_ko": "까치 울음소리"
+  },
+  {
+   "task_id": "t046",
+   "video_index": 16,
+   "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000157_mixed_temporal_shift_n05_dur065.mp4",
+   "query": "yodelling",
+   "duration": 65.349,
+   "query_ko": "요들"
+  },
+  {
+   "task_id": "t047",
+   "video_index": 16,
+   "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000157_mixed_temporal_shift_n05_dur065.mp4",
+   "query": "playing harpsichord",
+   "duration": 65.349,
+   "query_ko": "하프시코드 연주"
+  },
+  {
+   "task_id": "t048",
+   "video_index": 16,
+   "query_id": "test_s000157_mixed_temporal_shift_n05_dur065_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000157_mixed_temporal_shift_n05_dur065.mp4",
+   "query": "playing violin, fiddle",
+   "duration": 65.349,
+   "query_ko": "바이올린 연주"
+  },
+  {
+   "task_id": "t049",
+   "video_index": 17,
+   "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000285_mixed_temporal_shift_n05_dur078.mp4",
+   "query": "bee, wasp, etc. buzzing",
+   "duration": 77.765,
+   "query_ko": "벌(꿀벌·말벌 등)이 윙윙거림"
+  },
+  {
+   "task_id": "t050",
+   "video_index": 17,
+   "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000285_mixed_temporal_shift_n05_dur078.mp4",
+   "query": "playing timbales",
+   "duration": 77.765,
+   "query_ko": "팀발레스 연주"
+  },
+  {
+   "task_id": "t051",
+   "video_index": 17,
+   "query_id": "test_s000285_mixed_temporal_shift_n05_dur078_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000285_mixed_temporal_shift_n05_dur078.mp4",
+   "query": "disc scratching",
+   "duration": 77.765,
+   "query_ko": "디제이 판 긁기(스크래치)"
+  },
+  {
+   "task_id": "t052",
+   "video_index": 18,
+   "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000137_mixed_temporal_shift_n08_dur109.mp4",
+   "query": "wind noise",
+   "duration": 109.374,
+   "query_ko": "바람 소리"
+  },
+  {
+   "task_id": "t053",
+   "video_index": 18,
+   "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000137_mixed_temporal_shift_n08_dur109.mp4",
+   "query": "ambulance siren",
+   "duration": 109.374,
+   "query_ko": "구급차 사이렌"
+  },
+  {
+   "task_id": "t054",
+   "video_index": 18,
+   "query_id": "test_s000137_mixed_temporal_shift_n08_dur109_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000137_mixed_temporal_shift_n08_dur109.mp4",
+   "query": "race car, auto racing",
+   "duration": 109.374,
+   "query_ko": "경주용 자동차, 자동차 경주"
+  },
+  {
+   "task_id": "t055",
+   "video_index": 19,
+   "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000287_mixed_temporal_shift_n06_dur080.mp4",
+   "query": "playing trombone",
+   "duration": 80.005,
+   "query_ko": "트롬본 연주"
+  },
+  {
+   "task_id": "t056",
+   "video_index": 19,
+   "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000287_mixed_temporal_shift_n06_dur080.mp4",
+   "query": "chicken crowing",
+   "duration": 80.005,
+   "query_ko": "닭 울음소리(꼬끼오)"
+  },
+  {
+   "task_id": "t057",
+   "video_index": 19,
+   "query_id": "test_s000287_mixed_temporal_shift_n06_dur080_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000287_mixed_temporal_shift_n06_dur080.mp4",
+   "query": "church bell ringing",
+   "duration": 80.005,
+   "query_ko": "교회 종소리"
+  },
+  {
+   "task_id": "t058",
+   "video_index": 20,
+   "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000268_mixed_temporal_shift_n06_dur085.mp4",
+   "query": "helicopter",
+   "duration": 84.847,
+   "query_ko": "헬리콥터"
+  },
+  {
+   "task_id": "t059",
+   "video_index": 20,
+   "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000268_mixed_temporal_shift_n06_dur085.mp4",
+   "query": "heart sounds, heartbeat",
+   "duration": 84.847,
+   "query_ko": "심장 소리, 심장 박동"
+  },
+  {
+   "task_id": "t060",
+   "video_index": 20,
+   "query_id": "test_s000268_mixed_temporal_shift_n06_dur085_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000268_mixed_temporal_shift_n06_dur085.mp4",
+   "query": "dog howling",
+   "duration": 84.847,
+   "query_ko": "개가 길게 울부짖음(하울링)"
+  },
+  {
+   "task_id": "t061",
+   "video_index": 21,
+   "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000067_mixed_temporal_shift_n06_dur074.mp4",
+   "query": "playing piano",
+   "duration": 74.458,
+   "query_ko": "피아노 연주"
+  },
+  {
+   "task_id": "t062",
+   "video_index": 21,
+   "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000067_mixed_temporal_shift_n06_dur074.mp4",
+   "query": "fireworks banging",
+   "duration": 74.458,
+   "query_ko": "불꽃놀이 터지는 소리"
+  },
+  {
+   "task_id": "t063",
+   "video_index": 21,
+   "query_id": "test_s000067_mixed_temporal_shift_n06_dur074_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000067_mixed_temporal_shift_n06_dur074.mp4",
+   "query": "orchestra",
+   "duration": 74.458,
+   "query_ko": "오케스트라"
+  },
+  {
+   "task_id": "t064",
+   "video_index": 22,
+   "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000201_mixed_temporal_shift_n09_dur111.mp4",
+   "query": "playing bugle",
+   "duration": 111.218,
+   "query_ko": "뷰글(군용 나팔) 연주"
+  },
+  {
+   "task_id": "t065",
+   "video_index": 22,
+   "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q06",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000201_mixed_temporal_shift_n09_dur111.mp4",
+   "query": "playing bagpipes",
+   "duration": 111.218,
+   "query_ko": "백파이프 연주"
+  },
+  {
+   "task_id": "t066",
+   "video_index": 22,
+   "query_id": "test_s000201_mixed_temporal_shift_n09_dur111_q08",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000201_mixed_temporal_shift_n09_dur111.mp4",
+   "query": "playing harpsichord",
+   "duration": 111.218,
+   "query_ko": "하프시코드 연주"
+  },
+  {
+   "task_id": "t067",
+   "video_index": 23,
+   "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000018_mixed_temporal_shift_n09_dur111.mp4",
+   "query": "male singing",
+   "duration": 110.902,
+   "query_ko": "남성의 노래"
+  },
+  {
+   "task_id": "t068",
+   "video_index": 23,
+   "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000018_mixed_temporal_shift_n09_dur111.mp4",
+   "query": "playing piano",
+   "duration": 110.902,
+   "query_ko": "피아노 연주"
+  },
+  {
+   "task_id": "t069",
+   "video_index": 23,
+   "query_id": "test_s000018_mixed_temporal_shift_n09_dur111_q08",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000018_mixed_temporal_shift_n09_dur111.mp4",
+   "query": "playing electronic organ",
+   "duration": 110.902,
+   "query_ko": "전자 오르간 연주"
+  },
+  {
+   "task_id": "t070",
+   "video_index": 24,
+   "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000264_mixed_temporal_shift_n05_dur058.mp4",
+   "query": "playing accordion",
+   "duration": 58.293,
+   "query_ko": "아코디언 연주"
+  },
+  {
+   "task_id": "t071",
+   "video_index": 24,
+   "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000264_mixed_temporal_shift_n05_dur058.mp4",
+   "query": "playing cello",
+   "duration": 58.293,
+   "query_ko": "첼로 연주"
+  },
+  {
+   "task_id": "t072",
+   "video_index": 24,
+   "query_id": "test_s000264_mixed_temporal_shift_n05_dur058_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000264_mixed_temporal_shift_n05_dur058.mp4",
+   "query": "fireworks banging",
+   "duration": 58.293,
+   "query_ko": "불꽃놀이 터지는 소리"
+  },
+  {
+   "task_id": "t073",
+   "video_index": 25,
+   "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000236_mixed_temporal_shift_n08_dur098.mp4",
+   "query": "playing erhu",
+   "duration": 98.41,
+   "query_ko": "얼후(중국 현악기) 연주"
+  },
+  {
+   "task_id": "t074",
+   "video_index": 25,
+   "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000236_mixed_temporal_shift_n08_dur098.mp4",
+   "query": "playing cymbal",
+   "duration": 98.41,
+   "query_ko": "심벌즈 연주"
+  },
+  {
+   "task_id": "t075",
+   "video_index": 25,
+   "query_id": "test_s000236_mixed_temporal_shift_n08_dur098_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000236_mixed_temporal_shift_n08_dur098.mp4",
+   "query": "playing banjo",
+   "duration": 98.41,
+   "query_ko": "밴조 연주"
+  },
+  {
+   "task_id": "t076",
+   "video_index": 26,
+   "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q06",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000019_mixed_temporal_shift_n09_dur108.mp4",
+   "query": "playing flute",
+   "duration": 107.978,
+   "query_ko": "플루트 연주"
+  },
+  {
+   "task_id": "t077",
+   "video_index": 26,
+   "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000019_mixed_temporal_shift_n09_dur108.mp4",
+   "query": "playing electric guitar",
+   "duration": 107.978,
+   "query_ko": "일렉트릭 기타 연주"
+  },
+  {
+   "task_id": "t078",
+   "video_index": 26,
+   "query_id": "test_s000019_mixed_temporal_shift_n09_dur108_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000019_mixed_temporal_shift_n09_dur108.mp4",
+   "query": "playing cymbal",
+   "duration": 107.978,
+   "query_ko": "심벌즈 연주"
+  },
+  {
+   "task_id": "t079",
+   "video_index": 27,
+   "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000230_mixed_temporal_shift_n05_dur075.mp4",
+   "query": "parrot talking",
+   "duration": 75.221,
+   "query_ko": "앵무새가 말함"
+  },
+  {
+   "task_id": "t080",
+   "video_index": 27,
+   "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000230_mixed_temporal_shift_n05_dur075.mp4",
+   "query": "playing didgeridoo",
+   "duration": 75.221,
+   "query_ko": "디저리두 연주"
+  },
+  {
+   "task_id": "t081",
+   "video_index": 27,
+   "query_id": "test_s000230_mixed_temporal_shift_n05_dur075_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000230_mixed_temporal_shift_n05_dur075.mp4",
+   "query": "sea waves",
+   "duration": 75.221,
+   "query_ko": "파도"
+  },
+  {
+   "task_id": "t082",
+   "video_index": 28,
+   "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q01",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000000_mixed_temporal_shift_n09_dur114.mp4",
+   "query": "female singing",
+   "duration": 113.657,
+   "query_ko": "여성의 노래"
+  },
+  {
+   "task_id": "t083",
+   "video_index": 28,
+   "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000000_mixed_temporal_shift_n09_dur114.mp4",
+   "query": "playing acoustic guitar",
+   "duration": 113.657,
+   "query_ko": "통기타(어쿠스틱 기타) 연주"
+  },
+  {
+   "task_id": "t084",
+   "video_index": 28,
+   "query_id": "test_s000000_mixed_temporal_shift_n09_dur114_q07",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000000_mixed_temporal_shift_n09_dur114.mp4",
+   "query": "playing flute",
+   "duration": 113.657,
+   "query_ko": "플루트 연주"
+  },
+  {
+   "task_id": "t085",
+   "video_index": 29,
+   "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q05",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000294_mixed_temporal_shift_n06_dur075.mp4",
+   "query": "bowling impact",
+   "duration": 75.407,
+   "query_ko": "볼링공이 핀에 부딪힘"
+  },
+  {
+   "task_id": "t086",
+   "video_index": 29,
+   "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q02",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000294_mixed_temporal_shift_n06_dur075.mp4",
+   "query": "playing marimba, xylophone",
+   "duration": 75.407,
+   "query_ko": "마림바·실로폰 연주"
+  },
+  {
+   "task_id": "t087",
+   "video_index": 29,
+   "query_id": "test_s000294_mixed_temporal_shift_n06_dur075_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000294_mixed_temporal_shift_n06_dur075.mp4",
+   "query": "dinosaurs bellowing",
+   "duration": 75.407,
+   "query_ko": "공룡 포효"
+  },
+  {
+   "task_id": "t088",
+   "video_index": 30,
+   "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q00",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000085_mixed_temporal_shift_n05_dur061.mp4",
+   "query": "playing saxophone",
+   "duration": 60.649,
+   "query_ko": "색소폰 연주"
+  },
+  {
+   "task_id": "t089",
+   "video_index": 30,
+   "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q04",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000085_mixed_temporal_shift_n05_dur061.mp4",
+   "query": "playing clarinet",
+   "duration": 60.649,
+   "query_ko": "클라리넷 연주"
+  },
+  {
+   "task_id": "t090",
+   "video_index": 30,
+   "query_id": "test_s000085_mixed_temporal_shift_n05_dur061_q03",
+   "video_url": "https://huggingface.co/datasets/TimeDuet/TimeDuet/resolve/main/videos/test/mixed_temporal_shift/test_s000085_mixed_temporal_shift_n05_dur061.mp4",
+   "query": "printer printing",
+   "duration": 60.649,
+   "query_ko": "프린터 인쇄"
+  }
+ ]
+}
